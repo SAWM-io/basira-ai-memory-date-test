@@ -74,7 +74,7 @@ Following the test's rules we ran the free harness check (adapter `echo`, 45/360
 
 ## Limits
 
-- Self-run by SAWM & Basira, not independently verified. We have asked the test's authors to verify it.
+- Self-run by SAWM & Basira, not independently verified.
 - One run, one answer model. A different answer model, or a different recall depth, may give a different score.
 - The Basira entities created by the run belong to a benchmark space and are not purged.
 
