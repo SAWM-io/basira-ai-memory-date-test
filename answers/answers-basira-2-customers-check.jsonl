@@ -1,0 +1,145 @@
+{"phase":"header","adapter":"basira (recall adaptive) + gpt-4.1-mini","reps":3,"startedAt":"2026-11-28T14:44:01.267Z"}
+{"qid":"A01","customer":"A","rep":1,"answer":"Quillon"}
+{"qid":"A01","customer":"A","rep":2,"answer":"Quillon"}
+{"qid":"A01","customer":"A","rep":3,"answer":"Quillon"}
+{"qid":"A02","customer":"A","rep":1,"answer":"Brindlemoor"}
+{"qid":"A02","customer":"A","rep":2,"answer":"Brindlemoor"}
+{"qid":"A02","customer":"A","rep":3,"answer":"Brindlemoor"}
+{"qid":"A03","customer":"A","rep":1,"answer":"Harrowick"}
+{"qid":"A03","customer":"A","rep":2,"answer":"Harrowick"}
+{"qid":"A03","customer":"A","rep":3,"answer":"Harrowick"}
+{"qid":"A04","customer":"A","rep":1,"answer":"Ironbark"}
+{"qid":"A04","customer":"A","rep":2,"answer":"Ironbark"}
+{"qid":"A04","customer":"A","rep":3,"answer":"Ironbark"}
+{"qid":"A05","customer":"A","rep":1,"answer":"Aisle"}
+{"qid":"A05","customer":"A","rep":2,"answer":"Aisle"}
+{"qid":"A05","customer":"A","rep":3,"answer":"Aisle"}
+{"qid":"A06","customer":"A","rep":1,"answer":"No"}
+{"qid":"A06","customer":"A","rep":2,"answer":"No."}
+{"qid":"A06","customer":"A","rep":3,"answer":"No."}
+{"qid":"A07","customer":"A","rep":1,"answer":"Yes"}
+{"qid":"A07","customer":"A","rep":2,"answer":"yes"}
+{"qid":"A07","customer":"A","rep":3,"answer":"yes"}
+{"qid":"A08","customer":"A","rep":1,"answer":"Dana"}
+{"qid":"A08","customer":"A","rep":2,"answer":"Dana"}
+{"qid":"A08","customer":"A","rep":3,"answer":"Dana"}
+{"qid":"A09","customer":"A","rep":1,"answer":"Wexcombe Avenue"}
+{"qid":"A09","customer":"A","rep":2,"answer":"Wexcombe Avenue"}
+{"qid":"A09","customer":"A","rep":3,"answer":"Wexcombe Avenue"}
+{"qid":"A10","customer":"A","rep":1,"answer":"Thursdays"}
+{"qid":"A10","customer":"A","rep":2,"answer":"Thursdays"}
+{"qid":"A10","customer":"A","rep":3,"answer":"Thursdays"}
+{"qid":"A11","customer":"A","rep":1,"answer":"Ysolde"}
+{"qid":"A11","customer":"A","rep":2,"answer":"Ysolde"}
+{"qid":"A11","customer":"A","rep":3,"answer":"Ysolde"}
+{"qid":"A12","customer":"A","rep":1,"answer":"Kestrelgate run"}
+{"qid":"A12","customer":"A","rep":2,"answer":"Kestrelgate run"}
+{"qid":"A12","customer":"A","rep":3,"answer":"Kestrelgate run"}
+{"qid":"A13","customer":"A","rep":1,"answer":"2026-02-03"}
+{"qid":"A13","customer":"A","rep":2,"answer":"2026-02-03"}
+{"qid":"A13","customer":"A","rep":3,"answer":"2026-02-03"}
+{"qid":"A14","customer":"A","rep":1,"answer":"2026-06-09"}
+{"qid":"A14","customer":"A","rep":2,"answer":"2026-06-09"}
+{"qid":"A14","customer":"A","rep":3,"answer":"2026-06-09"}
+{"qid":"A15","customer":"A","rep":1,"answer":"pottery course at Dunmere"}
+{"qid":"A15","customer":"A","rep":2,"answer":"pottery course at Dunmere"}
+{"qid":"A15","customer":"A","rep":3,"answer":"pottery course at Dunmere"}
+{"qid":"A16","customer":"A","rep":1,"answer":"Marlowe swim club"}
+{"qid":"A16","customer":"A","rep":2,"answer":"Marlowe swim club"}
+{"qid":"A16","customer":"A","rep":3,"answer":"Marlowe swim club"}
+{"qid":"A17","customer":"A","rep":1,"answer":"162"}
+{"qid":"A17","customer":"A","rep":2,"answer":"162"}
+{"qid":"A17","customer":"A","rep":3,"answer":"162"}
+{"qid":"A18","customer":"A","rep":1,"answer":"97"}
+{"qid":"A18","customer":"A","rep":2,"answer":"97"}
+{"qid":"A18","customer":"A","rep":3,"answer":"97"}
+{"qid":"A19","customer":"A","rep":1,"answer":"6"}
+{"qid":"A19","customer":"A","rep":2,"answer":"6"}
+{"qid":"A19","customer":"A","rep":3,"answer":"6"}
+{"qid":"A20","customer":"A","rep":1,"answer":"2"}
+{"qid":"A20","customer":"A","rep":2,"answer":"2"}
+{"qid":"A20","customer":"A","rep":3,"answer":"2"}
+{"qid":"A21","customer":"A","rep":1,"answer":"3"}
+{"qid":"A21","customer":"A","rep":2,"answer":"3"}
+{"qid":"A21","customer":"A","rep":3,"answer":"3"}
+{"qid":"A22","customer":"A","rep":1,"answer":"unknown"}
+{"qid":"A22","customer":"A","rep":2,"answer":"unknown"}
+{"qid":"A22","customer":"A","rep":3,"answer":"unknown"}
+{"qid":"A23","customer":"A","rep":1,"answer":"unknown"}
+{"qid":"A23","customer":"A","rep":2,"answer":"unknown"}
+{"qid":"A23","customer":"A","rep":3,"answer":"unknown"}
+{"qid":"A24","customer":"A","rep":1,"answer":"unknown"}
+{"qid":"A24","customer":"A","rep":2,"answer":"unknown"}
+{"qid":"A24","customer":"A","rep":3,"answer":"unknown"}
+{"qid":"B01","customer":"B","rep":1,"answer":"Brannoch"}
+{"qid":"B01","customer":"B","rep":2,"answer":"Brannoch"}
+{"qid":"B01","customer":"B","rep":3,"answer":"Brannoch"}
+{"qid":"B02","customer":"B","rep":1,"answer":"Halvergate"}
+{"qid":"B02","customer":"B","rep":2,"answer":"Halvergate"}
+{"qid":"B02","customer":"B","rep":3,"answer":"Halvergate"}
+{"qid":"B03","customer":"B","rep":1,"answer":"Eskerby"}
+{"qid":"B03","customer":"B","rep":2,"answer":"Eskerby"}
+{"qid":"B03","customer":"B","rep":3,"answer":"Eskerby"}
+{"qid":"B04","customer":"B","rep":1,"answer":"Flintlock"}
+{"qid":"B04","customer":"B","rep":2,"answer":"Flintlock"}
+{"qid":"B04","customer":"B","rep":3,"answer":"Flintlock"}
+{"qid":"B05","customer":"B","rep":1,"answer":"aisle"}
+{"qid":"B05","customer":"B","rep":2,"answer":"aisle"}
+{"qid":"B05","customer":"B","rep":3,"answer":"aisle"}
+{"qid":"B06","customer":"B","rep":1,"answer":"No"}
+{"qid":"B06","customer":"B","rep":2,"answer":"No"}
+{"qid":"B06","customer":"B","rep":3,"answer":"No."}
+{"qid":"B07","customer":"B","rep":1,"answer":"Yes"}
+{"qid":"B07","customer":"B","rep":2,"answer":"Yes"}
+{"qid":"B07","customer":"B","rep":3,"answer":"Yes"}
+{"qid":"B08","customer":"B","rep":1,"answer":"Luis"}
+{"qid":"B08","customer":"B","rep":2,"answer":"Luis"}
+{"qid":"B08","customer":"B","rep":3,"answer":"Luis"}
+{"qid":"B09","customer":"B","rep":1,"answer":"Pennistone Avenue"}
+{"qid":"B09","customer":"B","rep":2,"answer":"Pennistone Avenue"}
+{"qid":"B09","customer":"B","rep":3,"answer":"Pennistone Avenue"}
+{"qid":"B10","customer":"B","rep":1,"answer":"Fridays"}
+{"qid":"B10","customer":"B","rep":2,"answer":"Fridays"}
+{"qid":"B10","customer":"B","rep":3,"answer":"Fridays"}
+{"qid":"B11","customer":"B","rep":1,"answer":"Renske"}
+{"qid":"B11","customer":"B","rep":2,"answer":"Renske"}
+{"qid":"B11","customer":"B","rep":3,"answer":"Renske"}
+{"qid":"B12","customer":"B","rep":1,"answer":"Sablemere run"}
+{"qid":"B12","customer":"B","rep":2,"answer":"Sablemere run"}
+{"qid":"B12","customer":"B","rep":3,"answer":"Sablemere run"}
+{"qid":"B13","customer":"B","rep":1,"answer":"2026-02-17"}
+{"qid":"B13","customer":"B","rep":2,"answer":"2026-02-17"}
+{"qid":"B13","customer":"B","rep":3,"answer":"2026-02-17"}
+{"qid":"B14","customer":"B","rep":1,"answer":"2026-06-23"}
+{"qid":"B14","customer":"B","rep":2,"answer":"2026-06-23"}
+{"qid":"B14","customer":"B","rep":3,"answer":"2026-06-23"}
+{"qid":"B15","customer":"B","rep":1,"answer":"woodwork class at Thackley"}
+{"qid":"B15","customer":"B","rep":2,"answer":"woodwork class at Thackley"}
+{"qid":"B15","customer":"B","rep":3,"answer":"woodwork class at Thackley"}
+{"qid":"B16","customer":"B","rep":1,"answer":"Orrin cycling group"}
+{"qid":"B16","customer":"B","rep":2,"answer":"Orrin cycling group"}
+{"qid":"B16","customer":"B","rep":3,"answer":"Orrin cycling group"}
+{"qid":"B17","customer":"B","rep":1,"answer":"176"}
+{"qid":"B17","customer":"B","rep":2,"answer":"176"}
+{"qid":"B17","customer":"B","rep":3,"answer":"176"}
+{"qid":"B18","customer":"B","rep":1,"answer":"90"}
+{"qid":"B18","customer":"B","rep":2,"answer":"90"}
+{"qid":"B18","customer":"B","rep":3,"answer":"90"}
+{"qid":"B19","customer":"B","rep":1,"answer":"6"}
+{"qid":"B19","customer":"B","rep":2,"answer":"6"}
+{"qid":"B19","customer":"B","rep":3,"answer":"6"}
+{"qid":"B20","customer":"B","rep":1,"answer":"2"}
+{"qid":"B20","customer":"B","rep":2,"answer":"2"}
+{"qid":"B20","customer":"B","rep":3,"answer":"2"}
+{"qid":"B21","customer":"B","rep":1,"answer":"3"}
+{"qid":"B21","customer":"B","rep":2,"answer":"3"}
+{"qid":"B21","customer":"B","rep":3,"answer":"3"}
+{"qid":"B22","customer":"B","rep":1,"answer":"Unknown"}
+{"qid":"B22","customer":"B","rep":2,"answer":"Unknown"}
+{"qid":"B22","customer":"B","rep":3,"answer":"Unknown"}
+{"qid":"B23","customer":"B","rep":1,"answer":"unknown"}
+{"qid":"B23","customer":"B","rep":2,"answer":"unknown"}
+{"qid":"B23","customer":"B","rep":3,"answer":"unknown"}
+{"qid":"B24","customer":"B","rep":1,"answer":"unknown"}
+{"qid":"B24","customer":"B","rep":2,"answer":"unknown"}
+{"qid":"B24","customer":"B","rep":3,"answer":"unknown"}

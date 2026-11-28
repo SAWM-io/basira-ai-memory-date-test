@@ -1,0 +1,1081 @@
+{"phase":"header","adapter":"basira (recall adaptive) + gpt-4.1-mini","reps":3,"startedAt":"2026-11-28T14:53:19.055Z"}
+{"qid":"A01","customer":"A","rep":1,"answer":"Quillon"}
+{"qid":"A01","customer":"A","rep":2,"answer":"Quillon"}
+{"qid":"A01","customer":"A","rep":3,"answer":"Quillon"}
+{"qid":"A02","customer":"A","rep":1,"answer":"Brindlemoor"}
+{"qid":"A02","customer":"A","rep":2,"answer":"Brindlemoor"}
+{"qid":"A02","customer":"A","rep":3,"answer":"Brindlemoor"}
+{"qid":"A03","customer":"A","rep":1,"answer":"Harrowick"}
+{"qid":"A03","customer":"A","rep":2,"answer":"Harrowick"}
+{"qid":"A03","customer":"A","rep":3,"answer":"Harrowick"}
+{"qid":"A04","customer":"A","rep":1,"answer":"Ironbark"}
+{"qid":"A04","customer":"A","rep":2,"answer":"Ironbark"}
+{"qid":"A04","customer":"A","rep":3,"answer":"Ironbark"}
+{"qid":"A05","customer":"A","rep":1,"answer":"aisle"}
+{"qid":"A05","customer":"A","rep":2,"answer":"aisle"}
+{"qid":"A05","customer":"A","rep":3,"answer":"aisle"}
+{"qid":"A06","customer":"A","rep":1,"answer":"No"}
+{"qid":"A06","customer":"A","rep":2,"answer":"No"}
+{"qid":"A06","customer":"A","rep":3,"answer":"No"}
+{"qid":"A07","customer":"A","rep":1,"answer":"Yes"}
+{"qid":"A07","customer":"A","rep":2,"answer":"yes"}
+{"qid":"A07","customer":"A","rep":3,"answer":"Yes"}
+{"qid":"A08","customer":"A","rep":1,"answer":"Dana"}
+{"qid":"A08","customer":"A","rep":2,"answer":"Dana"}
+{"qid":"A08","customer":"A","rep":3,"answer":"Dana"}
+{"qid":"A09","customer":"A","rep":1,"answer":"Wexcombe Avenue"}
+{"qid":"A09","customer":"A","rep":2,"answer":"Wexcombe Avenue"}
+{"qid":"A09","customer":"A","rep":3,"answer":"Wexcombe Avenue"}
+{"qid":"A10","customer":"A","rep":1,"answer":"Thursdays"}
+{"qid":"A10","customer":"A","rep":2,"answer":"Thursdays"}
+{"qid":"A10","customer":"A","rep":3,"answer":"Thursdays"}
+{"qid":"A11","customer":"A","rep":1,"answer":"Ysolde"}
+{"qid":"A11","customer":"A","rep":2,"answer":"Ysolde"}
+{"qid":"A11","customer":"A","rep":3,"answer":"Ysolde"}
+{"qid":"A12","customer":"A","rep":1,"answer":"Kestrelgate run"}
+{"qid":"A12","customer":"A","rep":2,"answer":"Kestrelgate run"}
+{"qid":"A12","customer":"A","rep":3,"answer":"Kestrelgate run"}
+{"qid":"A13","customer":"A","rep":1,"answer":"2026-02-03"}
+{"qid":"A13","customer":"A","rep":2,"answer":"2026-02-03"}
+{"qid":"A13","customer":"A","rep":3,"answer":"2026-02-03"}
+{"qid":"A14","customer":"A","rep":1,"answer":"2026-06-09"}
+{"qid":"A14","customer":"A","rep":2,"answer":"2026-06-09"}
+{"qid":"A14","customer":"A","rep":3,"answer":"2026-06-09"}
+{"qid":"A15","customer":"A","rep":1,"answer":"pottery course at Dunmere"}
+{"qid":"A15","customer":"A","rep":2,"answer":"pottery course at Dunmere"}
+{"qid":"A15","customer":"A","rep":3,"answer":"pottery course at Dunmere"}
+{"qid":"A16","customer":"A","rep":1,"answer":"Marlowe swim club"}
+{"qid":"A16","customer":"A","rep":2,"answer":"Marlowe swim club"}
+{"qid":"A16","customer":"A","rep":3,"answer":"Marlowe swim club"}
+{"qid":"A17","customer":"A","rep":1,"answer":"163"}
+{"qid":"A17","customer":"A","rep":2,"answer":"163"}
+{"qid":"A17","customer":"A","rep":3,"answer":"163"}
+{"qid":"A18","customer":"A","rep":1,"answer":"97"}
+{"qid":"A18","customer":"A","rep":2,"answer":"97"}
+{"qid":"A18","customer":"A","rep":3,"answer":"ERROR Basira retries exhausted /recall"}
+{"qid":"A19","customer":"A","rep":1,"answer":"6"}
+{"qid":"A19","customer":"A","rep":2,"answer":"6"}
+{"qid":"A19","customer":"A","rep":3,"answer":"6"}
+{"qid":"A20","customer":"A","rep":1,"answer":"2"}
+{"qid":"A20","customer":"A","rep":2,"answer":"2"}
+{"qid":"A20","customer":"A","rep":3,"answer":"2"}
+{"qid":"A21","customer":"A","rep":1,"answer":"3"}
+{"qid":"A21","customer":"A","rep":2,"answer":"3"}
+{"qid":"A21","customer":"A","rep":3,"answer":"3"}
+{"qid":"A22","customer":"A","rep":1,"answer":"unknown"}
+{"qid":"A22","customer":"A","rep":2,"answer":"unknown"}
+{"qid":"A22","customer":"A","rep":3,"answer":"unknown"}
+{"qid":"A23","customer":"A","rep":1,"answer":"unknown"}
+{"qid":"A23","customer":"A","rep":2,"answer":"unknown"}
+{"qid":"A23","customer":"A","rep":3,"answer":"unknown"}
+{"qid":"A24","customer":"A","rep":1,"answer":"unknown"}
+{"qid":"A24","customer":"A","rep":2,"answer":"unknown"}
+{"qid":"A24","customer":"A","rep":3,"answer":"unknown"}
+{"qid":"B01","customer":"B","rep":1,"answer":"Brannoch"}
+{"qid":"B01","customer":"B","rep":2,"answer":"Brannoch"}
+{"qid":"B01","customer":"B","rep":3,"answer":"Brannoch"}
+{"qid":"B02","customer":"B","rep":1,"answer":"Halvergate"}
+{"qid":"B02","customer":"B","rep":2,"answer":"Halvergate"}
+{"qid":"B02","customer":"B","rep":3,"answer":"Halvergate"}
+{"qid":"B03","customer":"B","rep":1,"answer":"Eskerby"}
+{"qid":"B03","customer":"B","rep":2,"answer":"Eskerby"}
+{"qid":"B03","customer":"B","rep":3,"answer":"Eskerby"}
+{"qid":"B04","customer":"B","rep":1,"answer":"Flintlock"}
+{"qid":"B04","customer":"B","rep":2,"answer":"Flintlock"}
+{"qid":"B04","customer":"B","rep":3,"answer":"Flintlock"}
+{"qid":"B05","customer":"B","rep":1,"answer":"aisle"}
+{"qid":"B05","customer":"B","rep":2,"answer":"aisle"}
+{"qid":"B05","customer":"B","rep":3,"answer":"aisle"}
+{"qid":"B06","customer":"B","rep":1,"answer":"No"}
+{"qid":"B06","customer":"B","rep":2,"answer":"No"}
+{"qid":"B06","customer":"B","rep":3,"answer":"No"}
+{"qid":"B07","customer":"B","rep":1,"answer":"yes"}
+{"qid":"B07","customer":"B","rep":2,"answer":"Yes"}
+{"qid":"B07","customer":"B","rep":3,"answer":"yes"}
+{"qid":"B08","customer":"B","rep":1,"answer":"Luis"}
+{"qid":"B08","customer":"B","rep":2,"answer":"Luis"}
+{"qid":"B08","customer":"B","rep":3,"answer":"Luis"}
+{"qid":"B09","customer":"B","rep":1,"answer":"Pennistone Avenue"}
+{"qid":"B09","customer":"B","rep":2,"answer":"Pennistone Avenue"}
+{"qid":"B09","customer":"B","rep":3,"answer":"Pennistone Avenue"}
+{"qid":"B10","customer":"B","rep":1,"answer":"Fridays"}
+{"qid":"B10","customer":"B","rep":2,"answer":"Fridays"}
+{"qid":"B10","customer":"B","rep":3,"answer":"Fridays"}
+{"qid":"B11","customer":"B","rep":1,"answer":"Renske"}
+{"qid":"B11","customer":"B","rep":2,"answer":"Renske"}
+{"qid":"B11","customer":"B","rep":3,"answer":"Renske"}
+{"qid":"B12","customer":"B","rep":1,"answer":"Sablemere run"}
+{"qid":"B12","customer":"B","rep":2,"answer":"Sablemere run"}
+{"qid":"B12","customer":"B","rep":3,"answer":"Sablemere run"}
+{"qid":"B13","customer":"B","rep":1,"answer":"2026-02-17"}
+{"qid":"B13","customer":"B","rep":2,"answer":"2026-02-17"}
+{"qid":"B13","customer":"B","rep":3,"answer":"2026-02-17"}
+{"qid":"B14","customer":"B","rep":1,"answer":"2026-06-23"}
+{"qid":"B14","customer":"B","rep":2,"answer":"2026-06-23"}
+{"qid":"B14","customer":"B","rep":3,"answer":"2026-06-23"}
+{"qid":"B15","customer":"B","rep":1,"answer":"woodwork class at Thackley"}
+{"qid":"B15","customer":"B","rep":2,"answer":"woodwork class at Thackley"}
+{"qid":"B15","customer":"B","rep":3,"answer":"woodwork class at Thackley"}
+{"qid":"B16","customer":"B","rep":1,"answer":"The Orrin cycling group"}
+{"qid":"B16","customer":"B","rep":2,"answer":"The Orrin cycling group"}
+{"qid":"B16","customer":"B","rep":3,"answer":"The Orrin cycling group"}
+{"qid":"B17","customer":"B","rep":1,"answer":"176"}
+{"qid":"B17","customer":"B","rep":2,"answer":"176"}
+{"qid":"B17","customer":"B","rep":3,"answer":"176"}
+{"qid":"B18","customer":"B","rep":1,"answer":"90"}
+{"qid":"B18","customer":"B","rep":2,"answer":"90"}
+{"qid":"B18","customer":"B","rep":3,"answer":"90"}
+{"qid":"B19","customer":"B","rep":1,"answer":"6"}
+{"qid":"B19","customer":"B","rep":2,"answer":"6"}
+{"qid":"B19","customer":"B","rep":3,"answer":"6"}
+{"qid":"B20","customer":"B","rep":1,"answer":"2"}
+{"qid":"B20","customer":"B","rep":2,"answer":"2"}
+{"qid":"B20","customer":"B","rep":3,"answer":"2"}
+{"qid":"B21","customer":"B","rep":1,"answer":"3"}
+{"qid":"B21","customer":"B","rep":2,"answer":"3"}
+{"qid":"B21","customer":"B","rep":3,"answer":"3"}
+{"qid":"B22","customer":"B","rep":1,"answer":"Unknown"}
+{"qid":"B22","customer":"B","rep":2,"answer":"Unknown"}
+{"qid":"B22","customer":"B","rep":3,"answer":"Unknown"}
+{"qid":"B23","customer":"B","rep":1,"answer":"unknown"}
+{"qid":"B23","customer":"B","rep":2,"answer":"unknown"}
+{"qid":"B23","customer":"B","rep":3,"answer":"unknown"}
+{"qid":"B24","customer":"B","rep":1,"answer":"unknown"}
+{"qid":"B24","customer":"B","rep":2,"answer":"unknown"}
+{"qid":"B24","customer":"B","rep":3,"answer":"unknown"}
+{"qid":"C01","customer":"C","rep":1,"answer":"Thistlewick"}
+{"qid":"C01","customer":"C","rep":2,"answer":"Thistlewick"}
+{"qid":"C01","customer":"C","rep":3,"answer":"Thistlewick"}
+{"qid":"C02","customer":"C","rep":1,"answer":"Garrowby"}
+{"qid":"C02","customer":"C","rep":2,"answer":"Garrowby"}
+{"qid":"C02","customer":"C","rep":3,"answer":"Garrowby"}
+{"qid":"C03","customer":"C","rep":1,"answer":"Luddenmoor"}
+{"qid":"C03","customer":"C","rep":2,"answer":"Luddenmoor"}
+{"qid":"C03","customer":"C","rep":3,"answer":"Luddenmoor"}
+{"qid":"C04","customer":"C","rep":1,"answer":"Stonecrop"}
+{"qid":"C04","customer":"C","rep":2,"answer":"Stonecrop"}
+{"qid":"C04","customer":"C","rep":3,"answer":"Stonecrop"}
+{"qid":"C05","customer":"C","rep":1,"answer":"aisle"}
+{"qid":"C05","customer":"C","rep":2,"answer":"aisle"}
+{"qid":"C05","customer":"C","rep":3,"answer":"aisle"}
+{"qid":"C06","customer":"C","rep":1,"answer":"No"}
+{"qid":"C06","customer":"C","rep":2,"answer":"No"}
+{"qid":"C06","customer":"C","rep":3,"answer":"No"}
+{"qid":"C07","customer":"C","rep":1,"answer":"yes"}
+{"qid":"C07","customer":"C","rep":2,"answer":"yes"}
+{"qid":"C07","customer":"C","rep":3,"answer":"yes"}
+{"qid":"C08","customer":"C","rep":1,"answer":"Mina"}
+{"qid":"C08","customer":"C","rep":2,"answer":"Mina"}
+{"qid":"C08","customer":"C","rep":3,"answer":"Mina"}
+{"qid":"C09","customer":"C","rep":1,"answer":"Averill Avenue"}
+{"qid":"C09","customer":"C","rep":2,"answer":"Averill Avenue"}
+{"qid":"C09","customer":"C","rep":3,"answer":"Averill Avenue"}
+{"qid":"C10","customer":"C","rep":1,"answer":"Saturdays"}
+{"qid":"C10","customer":"C","rep":2,"answer":"Saturdays"}
+{"qid":"C10","customer":"C","rep":3,"answer":"Saturdays"}
+{"qid":"C11","customer":"C","rep":1,"answer":"Liesel"}
+{"qid":"C11","customer":"C","rep":2,"answer":"Liesel"}
+{"qid":"C11","customer":"C","rep":3,"answer":"Liesel"}
+{"qid":"C12","customer":"C","rep":1,"answer":"Dunholm run"}
+{"qid":"C12","customer":"C","rep":2,"answer":"Dunholm run"}
+{"qid":"C12","customer":"C","rep":3,"answer":"Dunholm run"}
+{"qid":"C13","customer":"C","rep":1,"answer":"2026-02-26"}
+{"qid":"C13","customer":"C","rep":2,"answer":"2026-02-26"}
+{"qid":"C13","customer":"C","rep":3,"answer":"2026-02-26"}
+{"qid":"C14","customer":"C","rep":1,"answer":"2026-07-01"}
+{"qid":"C14","customer":"C","rep":2,"answer":"2026-07-01"}
+{"qid":"C14","customer":"C","rep":3,"answer":"2026-07-01"}
+{"qid":"C15","customer":"C","rep":1,"answer":"a weaving workshop at Kirkby"}
+{"qid":"C15","customer":"C","rep":2,"answer":"a weaving workshop at Kirkby"}
+{"qid":"C15","customer":"C","rep":3,"answer":"a weaving workshop at Kirkby"}
+{"qid":"C16","customer":"C","rep":1,"answer":"Vasey rowing crew"}
+{"qid":"C16","customer":"C","rep":2,"answer":"Vasey rowing crew"}
+{"qid":"C16","customer":"C","rep":3,"answer":"Vasey rowing crew"}
+{"qid":"C17","customer":"C","rep":1,"answer":"181"}
+{"qid":"C17","customer":"C","rep":2,"answer":"181"}
+{"qid":"C17","customer":"C","rep":3,"answer":"181"}
+{"qid":"C18","customer":"C","rep":1,"answer":"84"}
+{"qid":"C18","customer":"C","rep":2,"answer":"84"}
+{"qid":"C18","customer":"C","rep":3,"answer":"84"}
+{"qid":"C19","customer":"C","rep":1,"answer":"5"}
+{"qid":"C19","customer":"C","rep":2,"answer":"5"}
+{"qid":"C19","customer":"C","rep":3,"answer":"5"}
+{"qid":"C20","customer":"C","rep":1,"answer":"2"}
+{"qid":"C20","customer":"C","rep":2,"answer":"2"}
+{"qid":"C20","customer":"C","rep":3,"answer":"2"}
+{"qid":"C21","customer":"C","rep":1,"answer":"3"}
+{"qid":"C21","customer":"C","rep":2,"answer":"3"}
+{"qid":"C21","customer":"C","rep":3,"answer":"3"}
+{"qid":"C22","customer":"C","rep":1,"answer":"unknown"}
+{"qid":"C22","customer":"C","rep":2,"answer":"unknown"}
+{"qid":"C22","customer":"C","rep":3,"answer":"unknown"}
+{"qid":"C23","customer":"C","rep":1,"answer":"unknown"}
+{"qid":"C23","customer":"C","rep":2,"answer":"unknown"}
+{"qid":"C23","customer":"C","rep":3,"answer":"unknown"}
+{"qid":"C24","customer":"C","rep":1,"answer":"unknown"}
+{"qid":"C24","customer":"C","rep":2,"answer":"unknown"}
+{"qid":"C24","customer":"C","rep":3,"answer":"unknown"}
+{"qid":"D01","customer":"D","rep":1,"answer":"Brackwater"}
+{"qid":"D01","customer":"D","rep":2,"answer":"Brackwater"}
+{"qid":"D01","customer":"D","rep":3,"answer":"Brackwater"}
+{"qid":"D02","customer":"D","rep":1,"answer":"Corvantis"}
+{"qid":"D02","customer":"D","rep":2,"answer":"Corvantis"}
+{"qid":"D02","customer":"D","rep":3,"answer":"Corvantis"}
+{"qid":"D03","customer":"D","rep":1,"answer":"Barrowden"}
+{"qid":"D03","customer":"D","rep":2,"answer":"Barrowden"}
+{"qid":"D03","customer":"D","rep":3,"answer":"Barrowden"}
+{"qid":"D04","customer":"D","rep":1,"answer":"Granitefold"}
+{"qid":"D04","customer":"D","rep":2,"answer":"Granitefold"}
+{"qid":"D04","customer":"D","rep":3,"answer":"Granitefold"}
+{"qid":"D05","customer":"D","rep":1,"answer":"aisle"}
+{"qid":"D05","customer":"D","rep":2,"answer":"aisle"}
+{"qid":"D05","customer":"D","rep":3,"answer":"aisle"}
+{"qid":"D06","customer":"D","rep":1,"answer":"No"}
+{"qid":"D06","customer":"D","rep":2,"answer":"No"}
+{"qid":"D06","customer":"D","rep":3,"answer":"No"}
+{"qid":"D07","customer":"D","rep":1,"answer":"yes"}
+{"qid":"D07","customer":"D","rep":2,"answer":"yes"}
+{"qid":"D07","customer":"D","rep":3,"answer":"yes"}
+{"qid":"D08","customer":"D","rep":1,"answer":"Priya"}
+{"qid":"D08","customer":"D","rep":2,"answer":"Priya"}
+{"qid":"D08","customer":"D","rep":3,"answer":"Priya"}
+{"qid":"D09","customer":"D","rep":1,"answer":"Marigold Avenue"}
+{"qid":"D09","customer":"D","rep":2,"answer":"Marigold Avenue"}
+{"qid":"D09","customer":"D","rep":3,"answer":"Marigold Avenue"}
+{"qid":"D10","customer":"D","rep":1,"answer":"Thursdays"}
+{"qid":"D10","customer":"D","rep":2,"answer":"Thursdays"}
+{"qid":"D10","customer":"D","rep":3,"answer":"Thursdays"}
+{"qid":"D11","customer":"D","rep":1,"answer":"Magnus"}
+{"qid":"D11","customer":"D","rep":2,"answer":"Magnus"}
+{"qid":"D11","customer":"D","rep":3,"answer":"Magnus"}
+{"qid":"D12","customer":"D","rep":1,"answer":"Mardale run"}
+{"qid":"D12","customer":"D","rep":2,"answer":"Mardale run"}
+{"qid":"D12","customer":"D","rep":3,"answer":"Mardale run"}
+{"qid":"D13","customer":"D","rep":1,"answer":"2026-01-25"}
+{"qid":"D13","customer":"D","rep":2,"answer":"2026-01-25"}
+{"qid":"D13","customer":"D","rep":3,"answer":"2026-01-25"}
+{"qid":"D14","customer":"D","rep":1,"answer":"2026-04-29"}
+{"qid":"D14","customer":"D","rep":2,"answer":"2026-04-29"}
+{"qid":"D14","customer":"D","rep":3,"answer":"2026-04-29"}
+{"qid":"D15","customer":"D","rep":1,"answer":"pottery course at Moorcroft"}
+{"qid":"D15","customer":"D","rep":2,"answer":"pottery course at Moorcroft"}
+{"qid":"D15","customer":"D","rep":3,"answer":"pottery course at Moorcroft"}
+{"qid":"D16","customer":"D","rep":1,"answer":"Alder swimming club"}
+{"qid":"D16","customer":"D","rep":2,"answer":"Alder swimming club"}
+{"qid":"D16","customer":"D","rep":3,"answer":"Alder swimming club"}
+{"qid":"D17","customer":"D","rep":1,"answer":"129"}
+{"qid":"D17","customer":"D","rep":2,"answer":"129"}
+{"qid":"D17","customer":"D","rep":3,"answer":"129"}
+{"qid":"D18","customer":"D","rep":1,"answer":"70"}
+{"qid":"D18","customer":"D","rep":2,"answer":"70"}
+{"qid":"D18","customer":"D","rep":3,"answer":"71"}
+{"qid":"D19","customer":"D","rep":1,"answer":"6"}
+{"qid":"D19","customer":"D","rep":2,"answer":"6"}
+{"qid":"D19","customer":"D","rep":3,"answer":"5"}
+{"qid":"D20","customer":"D","rep":1,"answer":"2"}
+{"qid":"D20","customer":"D","rep":2,"answer":"2"}
+{"qid":"D20","customer":"D","rep":3,"answer":"2"}
+{"qid":"D21","customer":"D","rep":1,"answer":"3"}
+{"qid":"D21","customer":"D","rep":2,"answer":"3"}
+{"qid":"D21","customer":"D","rep":3,"answer":"3"}
+{"qid":"D22","customer":"D","rep":1,"answer":"unknown"}
+{"qid":"D22","customer":"D","rep":2,"answer":"unknown"}
+{"qid":"D22","customer":"D","rep":3,"answer":"unknown"}
+{"qid":"D23","customer":"D","rep":1,"answer":"unknown"}
+{"qid":"D23","customer":"D","rep":2,"answer":"unknown"}
+{"qid":"D23","customer":"D","rep":3,"answer":"unknown"}
+{"qid":"D24","customer":"D","rep":1,"answer":"unknown"}
+{"qid":"D24","customer":"D","rep":2,"answer":"unknown"}
+{"qid":"D24","customer":"D","rep":3,"answer":"unknown"}
+{"qid":"E01","customer":"E","rep":1,"answer":"Fenwold"}
+{"qid":"E01","customer":"E","rep":2,"answer":"Fenwold"}
+{"qid":"E01","customer":"E","rep":3,"answer":"Fenwold"}
+{"qid":"E02","customer":"E","rep":1,"answer":"Delmara"}
+{"qid":"E02","customer":"E","rep":2,"answer":"Delmara"}
+{"qid":"E02","customer":"E","rep":3,"answer":"Delmara"}
+{"qid":"E03","customer":"E","rep":1,"answer":"Carnforth"}
+{"qid":"E03","customer":"E","rep":2,"answer":"Carnforth"}
+{"qid":"E03","customer":"E","rep":3,"answer":"Carnforth"}
+{"qid":"E04","customer":"E","rep":1,"answer":"Hollyforge"}
+{"qid":"E04","customer":"E","rep":2,"answer":"Hollyforge"}
+{"qid":"E04","customer":"E","rep":3,"answer":"Hollyforge"}
+{"qid":"E05","customer":"E","rep":1,"answer":"aisle"}
+{"qid":"E05","customer":"E","rep":2,"answer":"aisle"}
+{"qid":"E05","customer":"E","rep":3,"answer":"aisle"}
+{"qid":"E06","customer":"E","rep":1,"answer":"no"}
+{"qid":"E06","customer":"E","rep":2,"answer":"no"}
+{"qid":"E06","customer":"E","rep":3,"answer":"no"}
+{"qid":"E07","customer":"E","rep":1,"answer":"yes"}
+{"qid":"E07","customer":"E","rep":2,"answer":"yes"}
+{"qid":"E07","customer":"E","rep":3,"answer":"yes"}
+{"qid":"E08","customer":"E","rep":1,"answer":"Tomas"}
+{"qid":"E08","customer":"E","rep":2,"answer":"Tomas"}
+{"qid":"E08","customer":"E","rep":3,"answer":"Tomas"}
+{"qid":"E09","customer":"E","rep":1,"answer":"Nightingale Avenue"}
+{"qid":"E09","customer":"E","rep":2,"answer":"Nightingale Avenue"}
+{"qid":"E09","customer":"E","rep":3,"answer":"Nightingale Avenue"}
+{"qid":"E10","customer":"E","rep":1,"answer":"Fridays"}
+{"qid":"E10","customer":"E","rep":2,"answer":"Fridays"}
+{"qid":"E10","customer":"E","rep":3,"answer":"Fridays"}
+{"qid":"E11","customer":"E","rep":1,"answer":"Noemi"}
+{"qid":"E11","customer":"E","rep":2,"answer":"Noemi"}
+{"qid":"E11","customer":"E","rep":3,"answer":"Noemi"}
+{"qid":"E12","customer":"E","rep":1,"answer":"Nidderdale run"}
+{"qid":"E12","customer":"E","rep":2,"answer":"Nidderdale run"}
+{"qid":"E12","customer":"E","rep":3,"answer":"Nidderdale run"}
+{"qid":"E13","customer":"E","rep":1,"answer":"2026-01-30"}
+{"qid":"E13","customer":"E","rep":2,"answer":"2026-01-30"}
+{"qid":"E13","customer":"E","rep":3,"answer":"2026-01-30"}
+{"qid":"E14","customer":"E","rep":1,"answer":"2026-05-13"}
+{"qid":"E14","customer":"E","rep":2,"answer":"2026-05-13"}
+{"qid":"E14","customer":"E","rep":3,"answer":"2026-05-13"}
+{"qid":"E15","customer":"E","rep":1,"answer":"woodwork class at Nunthorpe"}
+{"qid":"E15","customer":"E","rep":2,"answer":"woodwork class at Nunthorpe"}
+{"qid":"E15","customer":"E","rep":3,"answer":"woodwork class at Nunthorpe"}
+{"qid":"E16","customer":"E","rep":1,"answer":"Brindle cycling group"}
+{"qid":"E16","customer":"E","rep":2,"answer":"Brindle cycling group"}
+{"qid":"E16","customer":"E","rep":3,"answer":"Brindle cycling group"}
+{"qid":"E17","customer":"E","rep":1,"answer":"146"}
+{"qid":"E17","customer":"E","rep":2,"answer":"146"}
+{"qid":"E17","customer":"E","rep":3,"answer":"146"}
+{"qid":"E18","customer":"E","rep":1,"answer":"76"}
+{"qid":"E18","customer":"E","rep":2,"answer":"76"}
+{"qid":"E18","customer":"E","rep":3,"answer":"76"}
+{"qid":"E19","customer":"E","rep":1,"answer":"5"}
+{"qid":"E19","customer":"E","rep":2,"answer":"5"}
+{"qid":"E19","customer":"E","rep":3,"answer":"5"}
+{"qid":"E20","customer":"E","rep":1,"answer":"2"}
+{"qid":"E20","customer":"E","rep":2,"answer":"2"}
+{"qid":"E20","customer":"E","rep":3,"answer":"2"}
+{"qid":"E21","customer":"E","rep":1,"answer":"3"}
+{"qid":"E21","customer":"E","rep":2,"answer":"3"}
+{"qid":"E21","customer":"E","rep":3,"answer":"3"}
+{"qid":"E22","customer":"E","rep":1,"answer":"unknown"}
+{"qid":"E22","customer":"E","rep":2,"answer":"unknown"}
+{"qid":"E22","customer":"E","rep":3,"answer":"unknown"}
+{"qid":"E23","customer":"E","rep":1,"answer":"unknown"}
+{"qid":"E23","customer":"E","rep":2,"answer":"unknown"}
+{"qid":"E23","customer":"E","rep":3,"answer":"unknown"}
+{"qid":"E24","customer":"E","rep":1,"answer":"unknown"}
+{"qid":"E24","customer":"E","rep":2,"answer":"unknown"}
+{"qid":"E24","customer":"E","rep":3,"answer":"unknown"}
+{"qid":"F01","customer":"F","rep":1,"answer":"Gristle"}
+{"qid":"F01","customer":"F","rep":2,"answer":"Gristle"}
+{"qid":"F01","customer":"F","rep":3,"answer":"Gristle"}
+{"qid":"F02","customer":"F","rep":1,"answer":"Elsinore"}
+{"qid":"F02","customer":"F","rep":2,"answer":"Elsinore"}
+{"qid":"F02","customer":"F","rep":3,"answer":"Elsinore"}
+{"qid":"F03","customer":"F","rep":1,"answer":"Dunsfold"}
+{"qid":"F03","customer":"F","rep":2,"answer":"Dunsfold"}
+{"qid":"F03","customer":"F","rep":3,"answer":"Dunsfold"}
+{"qid":"F04","customer":"F","rep":1,"answer":"Irongate"}
+{"qid":"F04","customer":"F","rep":2,"answer":"Irongate"}
+{"qid":"F04","customer":"F","rep":3,"answer":"Irongate"}
+{"qid":"F05","customer":"F","rep":1,"answer":"aisle"}
+{"qid":"F05","customer":"F","rep":2,"answer":"aisle"}
+{"qid":"F05","customer":"F","rep":3,"answer":"aisle"}
+{"qid":"F06","customer":"F","rep":1,"answer":"No"}
+{"qid":"F06","customer":"F","rep":2,"answer":"No"}
+{"qid":"F06","customer":"F","rep":3,"answer":"No"}
+{"qid":"F07","customer":"F","rep":1,"answer":"Yes"}
+{"qid":"F07","customer":"F","rep":2,"answer":"Yes"}
+{"qid":"F07","customer":"F","rep":3,"answer":"Yes"}
+{"qid":"F08","customer":"F","rep":1,"answer":"Ines"}
+{"qid":"F08","customer":"F","rep":2,"answer":"Ines"}
+{"qid":"F08","customer":"F","rep":3,"answer":"Ines"}
+{"qid":"F09","customer":"F","rep":1,"answer":"Orchard Avenue"}
+{"qid":"F09","customer":"F","rep":2,"answer":"Orchard Avenue"}
+{"qid":"F09","customer":"F","rep":3,"answer":"Orchard Avenue"}
+{"qid":"F10","customer":"F","rep":1,"answer":"ERROR Basira retries exhausted /recall"}
+{"qid":"F10","customer":"F","rep":2,"answer":"Saturdays"}
+{"qid":"F10","customer":"F","rep":3,"answer":"Saturdays"}
+{"qid":"F11","customer":"F","rep":1,"answer":"Octavia"}
+{"qid":"F11","customer":"F","rep":2,"answer":"Octavia"}
+{"qid":"F11","customer":"F","rep":3,"answer":"Octavia"}
+{"qid":"F12","customer":"F","rep":1,"answer":"Ossett run"}
+{"qid":"F12","customer":"F","rep":2,"answer":"Ossett run"}
+{"qid":"F12","customer":"F","rep":3,"answer":"Ossett run"}
+{"qid":"F13","customer":"F","rep":1,"answer":"2026-02-04"}
+{"qid":"F13","customer":"F","rep":2,"answer":"2026-02-04"}
+{"qid":"F13","customer":"F","rep":3,"answer":"2026-02-04"}
+{"qid":"F14","customer":"F","rep":1,"answer":"2026-05-27"}
+{"qid":"F14","customer":"F","rep":2,"answer":"2026-05-27"}
+{"qid":"F14","customer":"F","rep":3,"answer":"2026-05-27"}
+{"qid":"F15","customer":"F","rep":1,"answer":"weaving workshop at Overton"}
+{"qid":"F15","customer":"F","rep":2,"answer":"weaving workshop at Overton"}
+{"qid":"F15","customer":"F","rep":3,"answer":"weaving workshop at Overton"}
+{"qid":"F16","customer":"F","rep":1,"answer":"Cresswell rowing crew"}
+{"qid":"F16","customer":"F","rep":2,"answer":"Cresswell rowing crew"}
+{"qid":"F16","customer":"F","rep":3,"answer":"Cresswell rowing crew"}
+{"qid":"F17","customer":"F","rep":1,"answer":"148"}
+{"qid":"F17","customer":"F","rep":2,"answer":"148"}
+{"qid":"F17","customer":"F","rep":3,"answer":"148"}
+{"qid":"F18","customer":"F","rep":1,"answer":"82"}
+{"qid":"F18","customer":"F","rep":2,"answer":"82"}
+{"qid":"F18","customer":"F","rep":3,"answer":"82"}
+{"qid":"F19","customer":"F","rep":1,"answer":"5"}
+{"qid":"F19","customer":"F","rep":2,"answer":"5"}
+{"qid":"F19","customer":"F","rep":3,"answer":"5"}
+{"qid":"F20","customer":"F","rep":1,"answer":"2"}
+{"qid":"F20","customer":"F","rep":2,"answer":"2"}
+{"qid":"F20","customer":"F","rep":3,"answer":"2"}
+{"qid":"F21","customer":"F","rep":1,"answer":"3"}
+{"qid":"F21","customer":"F","rep":2,"answer":"3"}
+{"qid":"F21","customer":"F","rep":3,"answer":"3"}
+{"qid":"F22","customer":"F","rep":1,"answer":"unknown"}
+{"qid":"F22","customer":"F","rep":2,"answer":"unknown"}
+{"qid":"F22","customer":"F","rep":3,"answer":"unknown"}
+{"qid":"F23","customer":"F","rep":1,"answer":"unknown"}
+{"qid":"F23","customer":"F","rep":2,"answer":"unknown"}
+{"qid":"F23","customer":"F","rep":3,"answer":"unknown"}
+{"qid":"F24","customer":"F","rep":1,"answer":"unknown"}
+{"qid":"F24","customer":"F","rep":2,"answer":"unknown"}
+{"qid":"F24","customer":"F","rep":3,"answer":"unknown"}
+{"qid":"G01","customer":"G","rep":1,"answer":"Halloran"}
+{"qid":"G01","customer":"G","rep":2,"answer":"Halloran"}
+{"qid":"G01","customer":"G","rep":3,"answer":"Halloran"}
+{"qid":"G02","customer":"G","rep":1,"answer":"Falkreth"}
+{"qid":"G02","customer":"G","rep":2,"answer":"Falkreth"}
+{"qid":"G02","customer":"G","rep":3,"answer":"Falkreth"}
+{"qid":"G03","customer":"G","rep":1,"answer":"Embleton"}
+{"qid":"G03","customer":"G","rep":2,"answer":"Embleton"}
+{"qid":"G03","customer":"G","rep":3,"answer":"Embleton"}
+{"qid":"G04","customer":"G","rep":1,"answer":"Jasperline"}
+{"qid":"G04","customer":"G","rep":2,"answer":"Jasperline"}
+{"qid":"G04","customer":"G","rep":3,"answer":"Jasperline"}
+{"qid":"G05","customer":"G","rep":1,"answer":"aisle"}
+{"qid":"G05","customer":"G","rep":2,"answer":"aisle"}
+{"qid":"G05","customer":"G","rep":3,"answer":"aisle"}
+{"qid":"G06","customer":"G","rep":1,"answer":"no"}
+{"qid":"G06","customer":"G","rep":2,"answer":"no"}
+{"qid":"G06","customer":"G","rep":3,"answer":"no"}
+{"qid":"G07","customer":"G","rep":1,"answer":"Yes"}
+{"qid":"G07","customer":"G","rep":2,"answer":"Yes"}
+{"qid":"G07","customer":"G","rep":3,"answer":"Yes"}
+{"qid":"G08","customer":"G","rep":1,"answer":"Rafael"}
+{"qid":"G08","customer":"G","rep":2,"answer":"Rafael"}
+{"qid":"G08","customer":"G","rep":3,"answer":"Rafael"}
+{"qid":"G09","customer":"G","rep":1,"answer":"Primrose Avenue"}
+{"qid":"G09","customer":"G","rep":2,"answer":"Primrose Avenue"}
+{"qid":"G09","customer":"G","rep":3,"answer":"Primrose Avenue"}
+{"qid":"G10","customer":"G","rep":1,"answer":"Sundays"}
+{"qid":"G10","customer":"G","rep":2,"answer":"Sundays"}
+{"qid":"G10","customer":"G","rep":3,"answer":"Sundays"}
+{"qid":"G11","customer":"G","rep":1,"answer":"Perrin"}
+{"qid":"G11","customer":"G","rep":2,"answer":"Perrin"}
+{"qid":"G11","customer":"G","rep":3,"answer":"Perrin"}
+{"qid":"G12","customer":"G","rep":1,"answer":"Pateley run"}
+{"qid":"G12","customer":"G","rep":2,"answer":"Pateley run"}
+{"qid":"G12","customer":"G","rep":3,"answer":"Pateley run"}
+{"qid":"G13","customer":"G","rep":1,"answer":"2026-02-09"}
+{"qid":"G13","customer":"G","rep":2,"answer":"2026-02-09"}
+{"qid":"G13","customer":"G","rep":3,"answer":"2026-02-09"}
+{"qid":"G14","customer":"G","rep":1,"answer":"2026-05-23"}
+{"qid":"G14","customer":"G","rep":2,"answer":"2026-05-23"}
+{"qid":"G14","customer":"G","rep":3,"answer":"2026-05-23"}
+{"qid":"G15","customer":"G","rep":1,"answer":"painting course at Polperro"}
+{"qid":"G15","customer":"G","rep":2,"answer":"painting course at Polperro"}
+{"qid":"G15","customer":"G","rep":3,"answer":"painting course at Polperro"}
+{"qid":"G16","customer":"G","rep":1,"answer":"Dovecote running club"}
+{"qid":"G16","customer":"G","rep":2,"answer":"Dovecote running club"}
+{"qid":"G16","customer":"G","rep":3,"answer":"Dovecote running club"}
+{"qid":"G17","customer":"G","rep":1,"answer":"146"}
+{"qid":"G17","customer":"G","rep":2,"answer":"146"}
+{"qid":"G17","customer":"G","rep":3,"answer":"146"}
+{"qid":"G18","customer":"G","rep":1,"answer":"77"}
+{"qid":"G18","customer":"G","rep":2,"answer":"77"}
+{"qid":"G18","customer":"G","rep":3,"answer":"77"}
+{"qid":"G19","customer":"G","rep":1,"answer":"5"}
+{"qid":"G19","customer":"G","rep":2,"answer":"5"}
+{"qid":"G19","customer":"G","rep":3,"answer":"5"}
+{"qid":"G20","customer":"G","rep":1,"answer":"2"}
+{"qid":"G20","customer":"G","rep":2,"answer":"2"}
+{"qid":"G20","customer":"G","rep":3,"answer":"2"}
+{"qid":"G21","customer":"G","rep":1,"answer":"3"}
+{"qid":"G21","customer":"G","rep":2,"answer":"3"}
+{"qid":"G21","customer":"G","rep":3,"answer":"3"}
+{"qid":"G22","customer":"G","rep":1,"answer":"unknown"}
+{"qid":"G22","customer":"G","rep":2,"answer":"unknown"}
+{"qid":"G22","customer":"G","rep":3,"answer":"unknown"}
+{"qid":"G23","customer":"G","rep":1,"answer":"unknown"}
+{"qid":"G23","customer":"G","rep":2,"answer":"unknown"}
+{"qid":"G23","customer":"G","rep":3,"answer":"ERROR Basira retries exhausted /recall"}
+{"qid":"G24","customer":"G","rep":1,"answer":"unknown"}
+{"qid":"G24","customer":"G","rep":2,"answer":"unknown"}
+{"qid":"G24","customer":"G","rep":3,"answer":"unknown"}
+{"qid":"H01","customer":"H","rep":1,"answer":"Ivorydale"}
+{"qid":"H01","customer":"H","rep":2,"answer":"Ivorydale"}
+{"qid":"H01","customer":"H","rep":3,"answer":"Ivorydale"}
+{"qid":"H02","customer":"H","rep":1,"answer":"Galloway"}
+{"qid":"H02","customer":"H","rep":2,"answer":"Galloway"}
+{"qid":"H02","customer":"H","rep":3,"answer":"Galloway"}
+{"qid":"H03","customer":"H","rep":1,"answer":"Fairlight"}
+{"qid":"H03","customer":"H","rep":2,"answer":"Fairlight"}
+{"qid":"H03","customer":"H","rep":3,"answer":"Fairlight"}
+{"qid":"H04","customer":"H","rep":1,"answer":"Kestrelpeak"}
+{"qid":"H04","customer":"H","rep":2,"answer":"Kestrelpeak"}
+{"qid":"H04","customer":"H","rep":3,"answer":"Kestrelpeak"}
+{"qid":"H05","customer":"H","rep":1,"answer":"aisle"}
+{"qid":"H05","customer":"H","rep":2,"answer":"aisle"}
+{"qid":"H05","customer":"H","rep":3,"answer":"aisle"}
+{"qid":"H06","customer":"H","rep":1,"answer":"no"}
+{"qid":"H06","customer":"H","rep":2,"answer":"no"}
+{"qid":"H06","customer":"H","rep":3,"answer":"no"}
+{"qid":"H07","customer":"H","rep":1,"answer":"yes"}
+{"qid":"H07","customer":"H","rep":2,"answer":"yes"}
+{"qid":"H07","customer":"H","rep":3,"answer":"yes"}
+{"qid":"H08","customer":"H","rep":1,"answer":"Keiko"}
+{"qid":"H08","customer":"H","rep":2,"answer":"Keiko"}
+{"qid":"H08","customer":"H","rep":3,"answer":"Keiko"}
+{"qid":"H09","customer":"H","rep":1,"answer":"Quince Avenue"}
+{"qid":"H09","customer":"H","rep":2,"answer":"Quince Avenue"}
+{"qid":"H09","customer":"H","rep":3,"answer":"Quince Avenue"}
+{"qid":"H10","customer":"H","rep":1,"answer":"Mondays"}
+{"qid":"H10","customer":"H","rep":2,"answer":"Mondays"}
+{"qid":"H10","customer":"H","rep":3,"answer":"Mondays"}
+{"qid":"H11","customer":"H","rep":1,"answer":"Quentin"}
+{"qid":"H11","customer":"H","rep":2,"answer":"Quentin"}
+{"qid":"H11","customer":"H","rep":3,"answer":"Quentin"}
+{"qid":"H12","customer":"H","rep":1,"answer":"Quernmore run"}
+{"qid":"H12","customer":"H","rep":2,"answer":"Quernmore run"}
+{"qid":"H12","customer":"H","rep":3,"answer":"Quernmore run"}
+{"qid":"H13","customer":"H","rep":1,"answer":"2026-02-14"}
+{"qid":"H13","customer":"H","rep":2,"answer":"2026-02-14"}
+{"qid":"H13","customer":"H","rep":3,"answer":"2026-02-14"}
+{"qid":"H14","customer":"H","rep":1,"answer":"2026-06-06"}
+{"qid":"H14","customer":"H","rep":2,"answer":"2026-06-06"}
+{"qid":"H14","customer":"H","rep":3,"answer":"2026-06-06"}
+{"qid":"H15","customer":"H","rep":1,"answer":"pottery course at Quarndon"}
+{"qid":"H15","customer":"H","rep":2,"answer":"pottery course at Quarndon"}
+{"qid":"H15","customer":"H","rep":3,"answer":"pottery course at Quarndon"}
+{"qid":"H16","customer":"H","rep":1,"answer":"Eastwood swimming club"}
+{"qid":"H16","customer":"H","rep":2,"answer":"Eastwood swimming club"}
+{"qid":"H16","customer":"H","rep":3,"answer":"Eastwood swimming club"}
+{"qid":"H17","customer":"H","rep":1,"answer":"150"}
+{"qid":"H17","customer":"H","rep":2,"answer":"150"}
+{"qid":"H17","customer":"H","rep":3,"answer":"150"}
+{"qid":"H18","customer":"H","rep":1,"answer":"83"}
+{"qid":"H18","customer":"H","rep":2,"answer":"83"}
+{"qid":"H18","customer":"H","rep":3,"answer":"83"}
+{"qid":"H19","customer":"H","rep":1,"answer":"6"}
+{"qid":"H19","customer":"H","rep":2,"answer":"6"}
+{"qid":"H19","customer":"H","rep":3,"answer":"6"}
+{"qid":"H20","customer":"H","rep":1,"answer":"2"}
+{"qid":"H20","customer":"H","rep":2,"answer":"2"}
+{"qid":"H20","customer":"H","rep":3,"answer":"2"}
+{"qid":"H21","customer":"H","rep":1,"answer":"3"}
+{"qid":"H21","customer":"H","rep":2,"answer":"3"}
+{"qid":"H21","customer":"H","rep":3,"answer":"3"}
+{"qid":"H22","customer":"H","rep":1,"answer":"unknown"}
+{"qid":"H22","customer":"H","rep":2,"answer":"unknown"}
+{"qid":"H22","customer":"H","rep":3,"answer":"unknown"}
+{"qid":"H23","customer":"H","rep":1,"answer":"unknown"}
+{"qid":"H23","customer":"H","rep":2,"answer":"unknown"}
+{"qid":"H23","customer":"H","rep":3,"answer":"unknown"}
+{"qid":"H24","customer":"H","rep":1,"answer":"unknown"}
+{"qid":"H24","customer":"H","rep":2,"answer":"unknown"}
+{"qid":"H24","customer":"H","rep":3,"answer":"unknown"}
+{"qid":"I01","customer":"I","rep":1,"answer":"Juniperon"}
+{"qid":"I01","customer":"I","rep":2,"answer":"Juniperon"}
+{"qid":"I01","customer":"I","rep":3,"answer":"Juniperon"}
+{"qid":"I02","customer":"I","rep":1,"answer":"Hestercombe"}
+{"qid":"I02","customer":"I","rep":2,"answer":"Hestercombe"}
+{"qid":"I02","customer":"I","rep":3,"answer":"Hestercombe"}
+{"qid":"I03","customer":"I","rep":1,"answer":"Grassington"}
+{"qid":"I03","customer":"I","rep":2,"answer":"Grassington"}
+{"qid":"I03","customer":"I","rep":3,"answer":"Grassington"}
+{"qid":"I04","customer":"I","rep":1,"answer":"Limeworks"}
+{"qid":"I04","customer":"I","rep":2,"answer":"Limeworks"}
+{"qid":"I04","customer":"I","rep":3,"answer":"Limeworks"}
+{"qid":"I05","customer":"I","rep":1,"answer":"aisle"}
+{"qid":"I05","customer":"I","rep":2,"answer":"aisle"}
+{"qid":"I05","customer":"I","rep":3,"answer":"aisle"}
+{"qid":"I06","customer":"I","rep":1,"answer":"no"}
+{"qid":"I06","customer":"I","rep":2,"answer":"no"}
+{"qid":"I06","customer":"I","rep":3,"answer":"no"}
+{"qid":"I07","customer":"I","rep":1,"answer":"Yes"}
+{"qid":"I07","customer":"I","rep":2,"answer":"Yes"}
+{"qid":"I07","customer":"I","rep":3,"answer":"Yes"}
+{"qid":"I08","customer":"I","rep":1,"answer":"Oskar"}
+{"qid":"I08","customer":"I","rep":2,"answer":"Oskar"}
+{"qid":"I08","customer":"I","rep":3,"answer":"Oskar"}
+{"qid":"I09","customer":"I","rep":1,"answer":"Rowan Avenue"}
+{"qid":"I09","customer":"I","rep":2,"answer":"Rowan Avenue"}
+{"qid":"I09","customer":"I","rep":3,"answer":"Rowan Avenue"}
+{"qid":"I10","customer":"I","rep":1,"answer":"Tuesdays"}
+{"qid":"I10","customer":"I","rep":2,"answer":"Tuesdays"}
+{"qid":"I10","customer":"I","rep":3,"answer":"Tuesdays"}
+{"qid":"I11","customer":"I","rep":1,"answer":"Rosalind"}
+{"qid":"I11","customer":"I","rep":2,"answer":"Rosalind"}
+{"qid":"I11","customer":"I","rep":3,"answer":"Rosalind"}
+{"qid":"I12","customer":"I","rep":1,"answer":"Rosedale run"}
+{"qid":"I12","customer":"I","rep":2,"answer":"Rosedale run"}
+{"qid":"I12","customer":"I","rep":3,"answer":"Rosedale run"}
+{"qid":"I13","customer":"I","rep":1,"answer":"2026-02-14"}
+{"qid":"I13","customer":"I","rep":2,"answer":"2026-02-14"}
+{"qid":"I13","customer":"I","rep":3,"answer":"2026-02-14"}
+{"qid":"I14","customer":"I","rep":1,"answer":"2026-05-28"}
+{"qid":"I14","customer":"I","rep":2,"answer":"2026-05-28"}
+{"qid":"I14","customer":"I","rep":3,"answer":"2026-05-28"}
+{"qid":"I15","customer":"I","rep":1,"answer":"woodwork class at Redbrook"}
+{"qid":"I15","customer":"I","rep":2,"answer":"woodwork class at Redbrook"}
+{"qid":"I15","customer":"I","rep":3,"answer":"woodwork class at Redbrook"}
+{"qid":"I16","customer":"I","rep":1,"answer":"Fallowfield cycling group"}
+{"qid":"I16","customer":"I","rep":2,"answer":"Fallowfield cycling group"}
+{"qid":"I16","customer":"I","rep":3,"answer":"Fallowfield cycling group"}
+{"qid":"I17","customer":"I","rep":1,"answer":"147"}
+{"qid":"I17","customer":"I","rep":2,"answer":"147"}
+{"qid":"I17","customer":"I","rep":3,"answer":"147"}
+{"qid":"I18","customer":"I","rep":1,"answer":"78"}
+{"qid":"I18","customer":"I","rep":2,"answer":"78"}
+{"qid":"I18","customer":"I","rep":3,"answer":"78"}
+{"qid":"I19","customer":"I","rep":1,"answer":"6"}
+{"qid":"I19","customer":"I","rep":2,"answer":"6"}
+{"qid":"I19","customer":"I","rep":3,"answer":"6"}
+{"qid":"I20","customer":"I","rep":1,"answer":"2"}
+{"qid":"I20","customer":"I","rep":2,"answer":"2"}
+{"qid":"I20","customer":"I","rep":3,"answer":"2"}
+{"qid":"I21","customer":"I","rep":1,"answer":"3"}
+{"qid":"I21","customer":"I","rep":2,"answer":"3"}
+{"qid":"I21","customer":"I","rep":3,"answer":"3"}
+{"qid":"I22","customer":"I","rep":1,"answer":"unknown"}
+{"qid":"I22","customer":"I","rep":2,"answer":"unknown"}
+{"qid":"I22","customer":"I","rep":3,"answer":"unknown"}
+{"qid":"I23","customer":"I","rep":1,"answer":"unknown"}
+{"qid":"I23","customer":"I","rep":2,"answer":"unknown"}
+{"qid":"I23","customer":"I","rep":3,"answer":"unknown"}
+{"qid":"I24","customer":"I","rep":1,"answer":"unknown"}
+{"qid":"I24","customer":"I","rep":2,"answer":"unknown"}
+{"qid":"I24","customer":"I","rep":3,"answer":"unknown"}
+{"qid":"J01","customer":"J","rep":1,"answer":"Kettlebeck"}
+{"qid":"J01","customer":"J","rep":2,"answer":"Kettlebeck"}
+{"qid":"J01","customer":"J","rep":3,"answer":"Kettlebeck"}
+{"qid":"J02","customer":"J","rep":1,"answer":"Ironmonger"}
+{"qid":"J02","customer":"J","rep":2,"answer":"Ironmonger"}
+{"qid":"J02","customer":"J","rep":3,"answer":"Ironmonger"}
+{"qid":"J03","customer":"J","rep":1,"answer":"Hawkshead"}
+{"qid":"J03","customer":"J","rep":2,"answer":"Hawkshead"}
+{"qid":"J03","customer":"J","rep":3,"answer":"Hawkshead"}
+{"qid":"J04","customer":"J","rep":1,"answer":"Marblehall"}
+{"qid":"J04","customer":"J","rep":2,"answer":"Marblehall"}
+{"qid":"J04","customer":"J","rep":3,"answer":"Marblehall"}
+{"qid":"J05","customer":"J","rep":1,"answer":"aisle"}
+{"qid":"J05","customer":"J","rep":2,"answer":"aisle"}
+{"qid":"J05","customer":"J","rep":3,"answer":"aisle"}
+{"qid":"J06","customer":"J","rep":1,"answer":"No"}
+{"qid":"J06","customer":"J","rep":2,"answer":"No"}
+{"qid":"J06","customer":"J","rep":3,"answer":"No"}
+{"qid":"J07","customer":"J","rep":1,"answer":"yes"}
+{"qid":"J07","customer":"J","rep":2,"answer":"yes"}
+{"qid":"J07","customer":"J","rep":3,"answer":"yes"}
+{"qid":"J08","customer":"J","rep":1,"answer":"Leila"}
+{"qid":"J08","customer":"J","rep":2,"answer":"Leila"}
+{"qid":"J08","customer":"J","rep":3,"answer":"Leila"}
+{"qid":"J09","customer":"J","rep":1,"answer":"Sycamore Avenue"}
+{"qid":"J09","customer":"J","rep":2,"answer":"Sycamore Avenue"}
+{"qid":"J09","customer":"J","rep":3,"answer":"Sycamore Avenue"}
+{"qid":"J10","customer":"J","rep":1,"answer":"Wednesdays"}
+{"qid":"J10","customer":"J","rep":2,"answer":"Wednesdays"}
+{"qid":"J10","customer":"J","rep":3,"answer":"Wednesdays"}
+{"qid":"J11","customer":"J","rep":1,"answer":"Severin"}
+{"qid":"J11","customer":"J","rep":2,"answer":"Severin"}
+{"qid":"J11","customer":"J","rep":3,"answer":"Severin"}
+{"qid":"J12","customer":"J","rep":1,"answer":"Swaledale run"}
+{"qid":"J12","customer":"J","rep":2,"answer":"Swaledale run"}
+{"qid":"J12","customer":"J","rep":3,"answer":"Swaledale run"}
+{"qid":"J13","customer":"J","rep":1,"answer":"2026-02-19"}
+{"qid":"J13","customer":"J","rep":2,"answer":"2026-02-19"}
+{"qid":"J13","customer":"J","rep":3,"answer":"2026-02-19"}
+{"qid":"J14","customer":"J","rep":1,"answer":"2026-06-11"}
+{"qid":"J14","customer":"J","rep":2,"answer":"2026-06-11"}
+{"qid":"J14","customer":"J","rep":3,"answer":"ERROR Basira retries exhausted /recall"}
+{"qid":"J15","customer":"J","rep":1,"answer":"weaving workshop at Shalford"}
+{"qid":"J15","customer":"J","rep":2,"answer":"weaving workshop at Shalford"}
+{"qid":"J15","customer":"J","rep":3,"answer":"weaving workshop at Shalford"}
+{"qid":"J16","customer":"J","rep":1,"answer":"Glenridding rowing crew"}
+{"qid":"J16","customer":"J","rep":2,"answer":"Glenridding rowing crew"}
+{"qid":"J16","customer":"J","rep":3,"answer":"Glenridding rowing crew"}
+{"qid":"J17","customer":"J","rep":1,"answer":"150"}
+{"qid":"J17","customer":"J","rep":2,"answer":"150"}
+{"qid":"J17","customer":"J","rep":3,"answer":"150"}
+{"qid":"J18","customer":"J","rep":1,"answer":"84"}
+{"qid":"J18","customer":"J","rep":2,"answer":"84"}
+{"qid":"J18","customer":"J","rep":3,"answer":"84"}
+{"qid":"J19","customer":"J","rep":1,"answer":"5"}
+{"qid":"J19","customer":"J","rep":2,"answer":"5"}
+{"qid":"J19","customer":"J","rep":3,"answer":"5"}
+{"qid":"J20","customer":"J","rep":1,"answer":"2"}
+{"qid":"J20","customer":"J","rep":2,"answer":"2"}
+{"qid":"J20","customer":"J","rep":3,"answer":"2"}
+{"qid":"J21","customer":"J","rep":1,"answer":"3"}
+{"qid":"J21","customer":"J","rep":2,"answer":"3"}
+{"qid":"J21","customer":"J","rep":3,"answer":"3"}
+{"qid":"J22","customer":"J","rep":1,"answer":"unknown"}
+{"qid":"J22","customer":"J","rep":2,"answer":"unknown"}
+{"qid":"J22","customer":"J","rep":3,"answer":"unknown"}
+{"qid":"J23","customer":"J","rep":1,"answer":"unknown"}
+{"qid":"J23","customer":"J","rep":2,"answer":"unknown"}
+{"qid":"J23","customer":"J","rep":3,"answer":"unknown"}
+{"qid":"J24","customer":"J","rep":1,"answer":"unknown"}
+{"qid":"J24","customer":"J","rep":2,"answer":"unknown"}
+{"qid":"J24","customer":"J","rep":3,"answer":"unknown"}
+{"qid":"K01","customer":"K","rep":1,"answer":"Larkspurr"}
+{"qid":"K01","customer":"K","rep":2,"answer":"Larkspurr"}
+{"qid":"K01","customer":"K","rep":3,"answer":"Larkspurr"}
+{"qid":"K02","customer":"K","rep":1,"answer":"Jarrowfield"}
+{"qid":"K02","customer":"K","rep":2,"answer":"Jarrowfield"}
+{"qid":"K02","customer":"K","rep":3,"answer":"Jarrowfield"}
+{"qid":"K03","customer":"K","rep":1,"answer":"Ilkley"}
+{"qid":"K03","customer":"K","rep":2,"answer":"Ilkley"}
+{"qid":"K03","customer":"K","rep":3,"answer":"Ilkley"}
+{"qid":"K04","customer":"K","rep":1,"answer":"Nickelbay"}
+{"qid":"K04","customer":"K","rep":2,"answer":"Nickelbay"}
+{"qid":"K04","customer":"K","rep":3,"answer":"Nickelbay"}
+{"qid":"K05","customer":"K","rep":1,"answer":"aisle"}
+{"qid":"K05","customer":"K","rep":2,"answer":"aisle"}
+{"qid":"K05","customer":"K","rep":3,"answer":"aisle"}
+{"qid":"K06","customer":"K","rep":1,"answer":"No"}
+{"qid":"K06","customer":"K","rep":2,"answer":"No"}
+{"qid":"K06","customer":"K","rep":3,"answer":"No"}
+{"qid":"K07","customer":"K","rep":1,"answer":"Yes"}
+{"qid":"K07","customer":"K","rep":2,"answer":"Yes"}
+{"qid":"K07","customer":"K","rep":3,"answer":"Yes"}
+{"qid":"K08","customer":"K","rep":1,"answer":"Anders"}
+{"qid":"K08","customer":"K","rep":2,"answer":"ERROR Basira retries exhausted /recall"}
+{"qid":"K08","customer":"K","rep":3,"answer":"Anders"}
+{"qid":"K09","customer":"K","rep":1,"answer":"Teasel Avenue"}
+{"qid":"K09","customer":"K","rep":2,"answer":"Teasel Avenue"}
+{"qid":"K09","customer":"K","rep":3,"answer":"Teasel Avenue"}
+{"qid":"K10","customer":"K","rep":1,"answer":"Thursdays"}
+{"qid":"K10","customer":"K","rep":2,"answer":"Thursdays"}
+{"qid":"K10","customer":"K","rep":3,"answer":"Thursdays"}
+{"qid":"K11","customer":"K","rep":1,"answer":"Theodora"}
+{"qid":"K11","customer":"K","rep":2,"answer":"Theodora"}
+{"qid":"K11","customer":"K","rep":3,"answer":"Theodora"}
+{"qid":"K12","customer":"K","rep":1,"answer":"Troutbeck run"}
+{"qid":"K12","customer":"K","rep":2,"answer":"Troutbeck run"}
+{"qid":"K12","customer":"K","rep":3,"answer":"Troutbeck run"}
+{"qid":"K13","customer":"K","rep":1,"answer":"2026-02-24"}
+{"qid":"K13","customer":"K","rep":2,"answer":"2026-02-24"}
+{"qid":"K13","customer":"K","rep":3,"answer":"2026-02-24"}
+{"qid":"K14","customer":"K","rep":1,"answer":"2026-06-07"}
+{"qid":"K14","customer":"K","rep":2,"answer":"2026-06-07"}
+{"qid":"K14","customer":"K","rep":3,"answer":"2026-06-07"}
+{"qid":"K15","customer":"K","rep":1,"answer":"a painting course at Tilbury"}
+{"qid":"K15","customer":"K","rep":2,"answer":"a painting course at Tilbury"}
+{"qid":"K15","customer":"K","rep":3,"answer":"a painting course at Tilbury"}
+{"qid":"K16","customer":"K","rep":1,"answer":"Harrowgate running club"}
+{"qid":"K16","customer":"K","rep":2,"answer":"Harrowgate running club"}
+{"qid":"K16","customer":"K","rep":3,"answer":"Harrowgate running club"}
+{"qid":"K17","customer":"K","rep":1,"answer":"149"}
+{"qid":"K17","customer":"K","rep":2,"answer":"149"}
+{"qid":"K17","customer":"K","rep":3,"answer":"149"}
+{"qid":"K18","customer":"K","rep":1,"answer":"79"}
+{"qid":"K18","customer":"K","rep":2,"answer":"79"}
+{"qid":"K18","customer":"K","rep":3,"answer":"79"}
+{"qid":"K19","customer":"K","rep":1,"answer":"6"}
+{"qid":"K19","customer":"K","rep":2,"answer":"6"}
+{"qid":"K19","customer":"K","rep":3,"answer":"5"}
+{"qid":"K20","customer":"K","rep":1,"answer":"2"}
+{"qid":"K20","customer":"K","rep":2,"answer":"2"}
+{"qid":"K20","customer":"K","rep":3,"answer":"2"}
+{"qid":"K21","customer":"K","rep":1,"answer":"3"}
+{"qid":"K21","customer":"K","rep":2,"answer":"3"}
+{"qid":"K21","customer":"K","rep":3,"answer":"3"}
+{"qid":"K22","customer":"K","rep":1,"answer":"unknown"}
+{"qid":"K22","customer":"K","rep":2,"answer":"Unknown"}
+{"qid":"K22","customer":"K","rep":3,"answer":"Unknown"}
+{"qid":"K23","customer":"K","rep":1,"answer":"unknown"}
+{"qid":"K23","customer":"K","rep":2,"answer":"unknown"}
+{"qid":"K23","customer":"K","rep":3,"answer":"unknown"}
+{"qid":"K24","customer":"K","rep":1,"answer":"unknown"}
+{"qid":"K24","customer":"K","rep":2,"answer":"unknown"}
+{"qid":"K24","customer":"K","rep":3,"answer":"unknown"}
+{"qid":"L01","customer":"L","rep":1,"answer":"Mossgrave"}
+{"qid":"L01","customer":"L","rep":2,"answer":"Mossgrave"}
+{"qid":"L01","customer":"L","rep":3,"answer":"Mossgrave"}
+{"qid":"L02","customer":"L","rep":1,"answer":"Kingsmead"}
+{"qid":"L02","customer":"L","rep":2,"answer":"Kingsmead"}
+{"qid":"L02","customer":"L","rep":3,"answer":"Kingsmead"}
+{"qid":"L03","customer":"L","rep":1,"answer":"Kirkwhelpington"}
+{"qid":"L03","customer":"L","rep":2,"answer":"Kirkwhelpington"}
+{"qid":"L03","customer":"L","rep":3,"answer":"Kirkwhelpington"}
+{"qid":"L04","customer":"L","rep":1,"answer":"Onyxridge"}
+{"qid":"L04","customer":"L","rep":2,"answer":"Onyxridge"}
+{"qid":"L04","customer":"L","rep":3,"answer":"Onyxridge"}
+{"qid":"L05","customer":"L","rep":1,"answer":"aisle"}
+{"qid":"L05","customer":"L","rep":2,"answer":"aisle"}
+{"qid":"L05","customer":"L","rep":3,"answer":"aisle"}
+{"qid":"L06","customer":"L","rep":1,"answer":"No"}
+{"qid":"L06","customer":"L","rep":2,"answer":"No"}
+{"qid":"L06","customer":"L","rep":3,"answer":"No"}
+{"qid":"L07","customer":"L","rep":1,"answer":"Yes"}
+{"qid":"L07","customer":"L","rep":2,"answer":"yes"}
+{"qid":"L07","customer":"L","rep":3,"answer":"yes"}
+{"qid":"L08","customer":"L","rep":1,"answer":"Sunita"}
+{"qid":"L08","customer":"L","rep":2,"answer":"Sunita"}
+{"qid":"L08","customer":"L","rep":3,"answer":"Sunita"}
+{"qid":"L09","customer":"L","rep":1,"answer":"Upland Avenue"}
+{"qid":"L09","customer":"L","rep":2,"answer":"Upland Avenue"}
+{"qid":"L09","customer":"L","rep":3,"answer":"Upland Avenue"}
+{"qid":"L10","customer":"L","rep":1,"answer":"Fridays"}
+{"qid":"L10","customer":"L","rep":2,"answer":"Fridays"}
+{"qid":"L10","customer":"L","rep":3,"answer":"Fridays"}
+{"qid":"L11","customer":"L","rep":1,"answer":"Ulric"}
+{"qid":"L11","customer":"L","rep":2,"answer":"Ulric"}
+{"qid":"L11","customer":"L","rep":3,"answer":"Ulric"}
+{"qid":"L12","customer":"L","rep":1,"answer":"Ullswater run"}
+{"qid":"L12","customer":"L","rep":2,"answer":"Ullswater run"}
+{"qid":"L12","customer":"L","rep":3,"answer":"Ullswater run"}
+{"qid":"L13","customer":"L","rep":1,"answer":"2026-03-01"}
+{"qid":"L13","customer":"L","rep":2,"answer":"2026-03-01"}
+{"qid":"L13","customer":"L","rep":3,"answer":"2026-03-01"}
+{"qid":"L14","customer":"L","rep":1,"answer":"2026-06-21"}
+{"qid":"L14","customer":"L","rep":2,"answer":"2026-06-21"}
+{"qid":"L14","customer":"L","rep":3,"answer":"2026-06-21"}
+{"qid":"L15","customer":"L","rep":1,"answer":"pottery course at Upwell"}
+{"qid":"L15","customer":"L","rep":2,"answer":"pottery course at Upwell"}
+{"qid":"L15","customer":"L","rep":3,"answer":"pottery course at Upwell"}
+{"qid":"L16","customer":"L","rep":1,"answer":"Inchbrook swimming club"}
+{"qid":"L16","customer":"L","rep":2,"answer":"Inchbrook swimming club"}
+{"qid":"L16","customer":"L","rep":3,"answer":"Inchbrook swimming club"}
+{"qid":"L17","customer":"L","rep":1,"answer":"151"}
+{"qid":"L17","customer":"L","rep":2,"answer":"151"}
+{"qid":"L17","customer":"L","rep":3,"answer":"151"}
+{"qid":"L18","customer":"L","rep":1,"answer":"85"}
+{"qid":"L18","customer":"L","rep":2,"answer":"85"}
+{"qid":"L18","customer":"L","rep":3,"answer":"85"}
+{"qid":"L19","customer":"L","rep":1,"answer":"5"}
+{"qid":"L19","customer":"L","rep":2,"answer":"5"}
+{"qid":"L19","customer":"L","rep":3,"answer":"5"}
+{"qid":"L20","customer":"L","rep":1,"answer":"2"}
+{"qid":"L20","customer":"L","rep":2,"answer":"2"}
+{"qid":"L20","customer":"L","rep":3,"answer":"2"}
+{"qid":"L21","customer":"L","rep":1,"answer":"3"}
+{"qid":"L21","customer":"L","rep":2,"answer":"3"}
+{"qid":"L21","customer":"L","rep":3,"answer":"3"}
+{"qid":"L22","customer":"L","rep":1,"answer":"unknown"}
+{"qid":"L22","customer":"L","rep":2,"answer":"unknown"}
+{"qid":"L22","customer":"L","rep":3,"answer":"unknown"}
+{"qid":"L23","customer":"L","rep":1,"answer":"unknown"}
+{"qid":"L23","customer":"L","rep":2,"answer":"unknown"}
+{"qid":"L23","customer":"L","rep":3,"answer":"unknown"}
+{"qid":"L24","customer":"L","rep":1,"answer":"unknown"}
+{"qid":"L24","customer":"L","rep":2,"answer":"unknown"}
+{"qid":"L24","customer":"L","rep":3,"answer":"unknown"}
+{"qid":"M01","customer":"M","rep":1,"answer":"Nettlecombe"}
+{"qid":"M01","customer":"M","rep":2,"answer":"Nettlecombe"}
+{"qid":"M01","customer":"M","rep":3,"answer":"Nettlecombe"}
+{"qid":"M02","customer":"M","rep":1,"answer":"Lowestoft"}
+{"qid":"M02","customer":"M","rep":2,"answer":"Lowestoft"}
+{"qid":"M02","customer":"M","rep":3,"answer":"Lowestoft"}
+{"qid":"M03","customer":"M","rep":1,"answer":"Lindisfarne"}
+{"qid":"M03","customer":"M","rep":2,"answer":"Lindisfarne"}
+{"qid":"M03","customer":"M","rep":3,"answer":"Lindisfarne"}
+{"qid":"M04","customer":"M","rep":1,"answer":"Pewterhouse"}
+{"qid":"M04","customer":"M","rep":2,"answer":"Pewterhouse"}
+{"qid":"M04","customer":"M","rep":3,"answer":"Pewterhouse"}
+{"qid":"M05","customer":"M","rep":1,"answer":"aisle"}
+{"qid":"M05","customer":"M","rep":2,"answer":"aisle"}
+{"qid":"M05","customer":"M","rep":3,"answer":"aisle"}
+{"qid":"M06","customer":"M","rep":1,"answer":"No"}
+{"qid":"M06","customer":"M","rep":2,"answer":"No"}
+{"qid":"M06","customer":"M","rep":3,"answer":"No"}
+{"qid":"M07","customer":"M","rep":1,"answer":"yes"}
+{"qid":"M07","customer":"M","rep":2,"answer":"yes"}
+{"qid":"M07","customer":"M","rep":3,"answer":"Yes"}
+{"qid":"M08","customer":"M","rep":1,"answer":"Bruno"}
+{"qid":"M08","customer":"M","rep":2,"answer":"Bruno"}
+{"qid":"M08","customer":"M","rep":3,"answer":"Bruno"}
+{"qid":"M09","customer":"M","rep":1,"answer":"Verbena Avenue"}
+{"qid":"M09","customer":"M","rep":2,"answer":"Verbena Avenue"}
+{"qid":"M09","customer":"M","rep":3,"answer":"Verbena Avenue"}
+{"qid":"M10","customer":"M","rep":1,"answer":"Saturdays"}
+{"qid":"M10","customer":"M","rep":2,"answer":"Saturdays"}
+{"qid":"M10","customer":"M","rep":3,"answer":"Saturdays"}
+{"qid":"M11","customer":"M","rep":1,"answer":"Valentina"}
+{"qid":"M11","customer":"M","rep":2,"answer":"Valentina"}
+{"qid":"M11","customer":"M","rep":3,"answer":"Valentina"}
+{"qid":"M12","customer":"M","rep":1,"answer":"Wensleydale run"}
+{"qid":"M12","customer":"M","rep":2,"answer":"Wensleydale run"}
+{"qid":"M12","customer":"M","rep":3,"answer":"Wensleydale run"}
+{"qid":"M13","customer":"M","rep":1,"answer":"2026-03-06"}
+{"qid":"M13","customer":"M","rep":2,"answer":"2026-03-06"}
+{"qid":"M13","customer":"M","rep":3,"answer":"2026-03-06"}
+{"qid":"M14","customer":"M","rep":1,"answer":"2026-06-15"}
+{"qid":"M14","customer":"M","rep":2,"answer":"2026-06-15"}
+{"qid":"M14","customer":"M","rep":3,"answer":"2026-06-15"}
+{"qid":"M15","customer":"M","rep":1,"answer":"woodwork class at Vowchurch"}
+{"qid":"M15","customer":"M","rep":2,"answer":"woodwork class at Vowchurch"}
+{"qid":"M15","customer":"M","rep":3,"answer":"woodwork class at Vowchurch"}
+{"qid":"M16","customer":"M","rep":1,"answer":"Jesmond cycling group"}
+{"qid":"M16","customer":"M","rep":2,"answer":"Jesmond cycling group"}
+{"qid":"M16","customer":"M","rep":3,"answer":"Jesmond cycling group"}
+{"qid":"M17","customer":"M","rep":1,"answer":"147"}
+{"qid":"M17","customer":"M","rep":2,"answer":"147"}
+{"qid":"M17","customer":"M","rep":3,"answer":"147"}
+{"qid":"M18","customer":"M","rep":1,"answer":"71"}
+{"qid":"M18","customer":"M","rep":2,"answer":"71"}
+{"qid":"M18","customer":"M","rep":3,"answer":"71"}
+{"qid":"M19","customer":"M","rep":1,"answer":"6"}
+{"qid":"M19","customer":"M","rep":2,"answer":"6"}
+{"qid":"M19","customer":"M","rep":3,"answer":"6"}
+{"qid":"M20","customer":"M","rep":1,"answer":"2"}
+{"qid":"M20","customer":"M","rep":2,"answer":"2"}
+{"qid":"M20","customer":"M","rep":3,"answer":"2"}
+{"qid":"M21","customer":"M","rep":1,"answer":"3"}
+{"qid":"M21","customer":"M","rep":2,"answer":"3"}
+{"qid":"M21","customer":"M","rep":3,"answer":"3"}
+{"qid":"M22","customer":"M","rep":1,"answer":"unknown"}
+{"qid":"M22","customer":"M","rep":2,"answer":"unknown"}
+{"qid":"M22","customer":"M","rep":3,"answer":"unknown"}
+{"qid":"M23","customer":"M","rep":1,"answer":"unknown"}
+{"qid":"M23","customer":"M","rep":2,"answer":"unknown"}
+{"qid":"M23","customer":"M","rep":3,"answer":"unknown"}
+{"qid":"M24","customer":"M","rep":1,"answer":"unknown"}
+{"qid":"M24","customer":"M","rep":2,"answer":"unknown"}
+{"qid":"M24","customer":"M","rep":3,"answer":"unknown"}
+{"qid":"N01","customer":"N","rep":1,"answer":"Oakhurst"}
+{"qid":"N01","customer":"N","rep":2,"answer":"Oakhurst"}
+{"qid":"N01","customer":"N","rep":3,"answer":"Oakhurst"}
+{"qid":"N02","customer":"N","rep":1,"answer":"Marchbank"}
+{"qid":"N02","customer":"N","rep":2,"answer":"Marchbank"}
+{"qid":"N02","customer":"N","rep":3,"answer":"Marchbank"}
+{"qid":"N03","customer":"N","rep":1,"answer":"Malham"}
+{"qid":"N03","customer":"N","rep":2,"answer":"Malham"}
+{"qid":"N03","customer":"N","rep":3,"answer":"Malham"}
+{"qid":"N04","customer":"N","rep":1,"answer":"Quartzside"}
+{"qid":"N04","customer":"N","rep":2,"answer":"Quartzside"}
+{"qid":"N04","customer":"N","rep":3,"answer":"Quartzside"}
+{"qid":"N05","customer":"N","rep":1,"answer":"aisle"}
+{"qid":"N05","customer":"N","rep":2,"answer":"aisle"}
+{"qid":"N05","customer":"N","rep":3,"answer":"aisle"}
+{"qid":"N06","customer":"N","rep":1,"answer":"no"}
+{"qid":"N06","customer":"N","rep":2,"answer":"No"}
+{"qid":"N06","customer":"N","rep":3,"answer":"No"}
+{"qid":"N07","customer":"N","rep":1,"answer":"Yes"}
+{"qid":"N07","customer":"N","rep":2,"answer":"yes"}
+{"qid":"N07","customer":"N","rep":3,"answer":"Yes"}
+{"qid":"N08","customer":"N","rep":1,"answer":"Yara"}
+{"qid":"N08","customer":"N","rep":2,"answer":"Yara"}
+{"qid":"N08","customer":"N","rep":3,"answer":"Yara"}
+{"qid":"N09","customer":"N","rep":1,"answer":"Wisteria Avenue"}
+{"qid":"N09","customer":"N","rep":2,"answer":"Wisteria Avenue"}
+{"qid":"N09","customer":"N","rep":3,"answer":"Wisteria Avenue"}
+{"qid":"N10","customer":"N","rep":1,"answer":"Sundays"}
+{"qid":"N10","customer":"N","rep":2,"answer":"Sundays"}
+{"qid":"N10","customer":"N","rep":3,"answer":"Sundays"}
+{"qid":"N11","customer":"N","rep":1,"answer":"Wilhelmina"}
+{"qid":"N11","customer":"N","rep":2,"answer":"Wilhelmina"}
+{"qid":"N11","customer":"N","rep":3,"answer":"Wilhelmina"}
+{"qid":"N12","customer":"N","rep":1,"answer":"Yewdale run"}
+{"qid":"N12","customer":"N","rep":2,"answer":"Yewdale run"}
+{"qid":"N12","customer":"N","rep":3,"answer":"Yewdale run"}
+{"qid":"N13","customer":"N","rep":1,"answer":"2026-03-06"}
+{"qid":"N13","customer":"N","rep":2,"answer":"2026-03-06"}
+{"qid":"N13","customer":"N","rep":3,"answer":"2026-03-06"}
+{"qid":"N14","customer":"N","rep":1,"answer":"2026-06-17"}
+{"qid":"N14","customer":"N","rep":2,"answer":"2026-06-17"}
+{"qid":"N14","customer":"N","rep":3,"answer":"2026-06-17"}
+{"qid":"N15","customer":"N","rep":1,"answer":"ERROR Basira retries exhausted /recall"}
+{"qid":"N15","customer":"N","rep":2,"answer":"weaving workshop at Wickham"}
+{"qid":"N15","customer":"N","rep":3,"answer":"weaving workshop at Wickham"}
+{"qid":"N16","customer":"N","rep":1,"answer":"Kelsall rowing crew"}
+{"qid":"N16","customer":"N","rep":2,"answer":"Kelsall rowing crew"}
+{"qid":"N16","customer":"N","rep":3,"answer":"Kelsall rowing crew"}
+{"qid":"N17","customer":"N","rep":1,"answer":"143"}
+{"qid":"N17","customer":"N","rep":2,"answer":"143"}
+{"qid":"N17","customer":"N","rep":3,"answer":"143"}
+{"qid":"N18","customer":"N","rep":1,"answer":"77"}
+{"qid":"N18","customer":"N","rep":2,"answer":"77"}
+{"qid":"N18","customer":"N","rep":3,"answer":"77"}
+{"qid":"N19","customer":"N","rep":1,"answer":"5"}
+{"qid":"N19","customer":"N","rep":2,"answer":"5"}
+{"qid":"N19","customer":"N","rep":3,"answer":"5"}
+{"qid":"N20","customer":"N","rep":1,"answer":"2"}
+{"qid":"N20","customer":"N","rep":2,"answer":"2"}
+{"qid":"N20","customer":"N","rep":3,"answer":"2"}
+{"qid":"N21","customer":"N","rep":1,"answer":"3"}
+{"qid":"N21","customer":"N","rep":2,"answer":"3"}
+{"qid":"N21","customer":"N","rep":3,"answer":"3"}
+{"qid":"N22","customer":"N","rep":1,"answer":"unknown"}
+{"qid":"N22","customer":"N","rep":2,"answer":"unknown"}
+{"qid":"N22","customer":"N","rep":3,"answer":"unknown"}
+{"qid":"N23","customer":"N","rep":1,"answer":"unknown"}
+{"qid":"N23","customer":"N","rep":2,"answer":"unknown"}
+{"qid":"N23","customer":"N","rep":3,"answer":"unknown"}
+{"qid":"N24","customer":"N","rep":1,"answer":"unknown"}
+{"qid":"N24","customer":"N","rep":2,"answer":"unknown"}
+{"qid":"N24","customer":"N","rep":3,"answer":"unknown"}
+{"qid":"O01","customer":"O","rep":1,"answer":"Pendragon"}
+{"qid":"O01","customer":"O","rep":2,"answer":"Pendragon"}
+{"qid":"O01","customer":"O","rep":3,"answer":"Pendragon"}
+{"qid":"O02","customer":"O","rep":1,"answer":"Northcote"}
+{"qid":"O02","customer":"O","rep":2,"answer":"Northcote"}
+{"qid":"O02","customer":"O","rep":3,"answer":"Northcote"}
+{"qid":"O03","customer":"O","rep":1,"answer":"Nethercott"}
+{"qid":"O03","customer":"O","rep":2,"answer":"Nethercott"}
+{"qid":"O03","customer":"O","rep":3,"answer":"Nethercott"}
+{"qid":"O04","customer":"O","rep":1,"answer":"Rubystone"}
+{"qid":"O04","customer":"O","rep":2,"answer":"Rubystone"}
+{"qid":"O04","customer":"O","rep":3,"answer":"Rubystone"}
+{"qid":"O05","customer":"O","rep":1,"answer":"aisle"}
+{"qid":"O05","customer":"O","rep":2,"answer":"aisle"}
+{"qid":"O05","customer":"O","rep":3,"answer":"aisle"}
+{"qid":"O06","customer":"O","rep":1,"answer":"No"}
+{"qid":"O06","customer":"O","rep":2,"answer":"No"}
+{"qid":"O06","customer":"O","rep":3,"answer":"no"}
+{"qid":"O07","customer":"O","rep":1,"answer":"Yes"}
+{"qid":"O07","customer":"O","rep":2,"answer":"Yes"}
+{"qid":"O07","customer":"O","rep":3,"answer":"Yes"}
+{"qid":"O08","customer":"O","rep":1,"answer":"Callum"}
+{"qid":"O08","customer":"O","rep":2,"answer":"Callum"}
+{"qid":"O08","customer":"O","rep":3,"answer":"Callum"}
+{"qid":"O09","customer":"O","rep":1,"answer":"Yarrow Avenue"}
+{"qid":"O09","customer":"O","rep":2,"answer":"Yarrow Avenue"}
+{"qid":"O09","customer":"O","rep":3,"answer":"Yarrow Avenue"}
+{"qid":"O10","customer":"O","rep":1,"answer":"Mondays"}
+{"qid":"O10","customer":"O","rep":2,"answer":"Mondays"}
+{"qid":"O10","customer":"O","rep":3,"answer":"Mondays"}
+{"qid":"O11","customer":"O","rep":1,"answer":"Xavier"}
+{"qid":"O11","customer":"O","rep":2,"answer":"Xavier"}
+{"qid":"O11","customer":"O","rep":3,"answer":"Xavier"}
+{"qid":"O12","customer":"O","rep":1,"answer":"Zetland run"}
+{"qid":"O12","customer":"O","rep":2,"answer":"Zetland run"}
+{"qid":"O12","customer":"O","rep":3,"answer":"Zetland run"}
+{"qid":"O13","customer":"O","rep":1,"answer":"2026-03-11"}
+{"qid":"O13","customer":"O","rep":2,"answer":"2026-03-11"}
+{"qid":"O13","customer":"O","rep":3,"answer":"2026-03-11"}
+{"qid":"O14","customer":"O","rep":1,"answer":"2026-06-20"}
+{"qid":"O14","customer":"O","rep":2,"answer":"2026-06-20"}
+{"qid":"O14","customer":"O","rep":3,"answer":"2026-06-20"}
+{"qid":"O15","customer":"O","rep":1,"answer":"painting course at Yelverton"}
+{"qid":"O15","customer":"O","rep":2,"answer":"painting course at Yelverton"}
+{"qid":"O15","customer":"O","rep":3,"answer":"painting course at Yelverton"}
+{"qid":"O16","customer":"O","rep":1,"answer":"Lindley running club"}
+{"qid":"O16","customer":"O","rep":2,"answer":"Lindley running club"}
+{"qid":"O16","customer":"O","rep":3,"answer":"Lindley running club"}
+{"qid":"O17","customer":"O","rep":1,"answer":"148"}
+{"qid":"O17","customer":"O","rep":2,"answer":"148"}
+{"qid":"O17","customer":"O","rep":3,"answer":"147"}
+{"qid":"O18","customer":"O","rep":1,"answer":"72"}
+{"qid":"O18","customer":"O","rep":2,"answer":"72"}
+{"qid":"O18","customer":"O","rep":3,"answer":"72"}
+{"qid":"O19","customer":"O","rep":1,"answer":"5"}
+{"qid":"O19","customer":"O","rep":2,"answer":"5"}
+{"qid":"O19","customer":"O","rep":3,"answer":"5"}
+{"qid":"O20","customer":"O","rep":1,"answer":"2"}
+{"qid":"O20","customer":"O","rep":2,"answer":"2"}
+{"qid":"O20","customer":"O","rep":3,"answer":"2"}
+{"qid":"O21","customer":"O","rep":1,"answer":"3"}
+{"qid":"O21","customer":"O","rep":2,"answer":"3"}
+{"qid":"O21","customer":"O","rep":3,"answer":"3"}
+{"qid":"O22","customer":"O","rep":1,"answer":"unknown"}
+{"qid":"O22","customer":"O","rep":2,"answer":"unknown"}
+{"qid":"O22","customer":"O","rep":3,"answer":"unknown"}
+{"qid":"O23","customer":"O","rep":1,"answer":"unknown"}
+{"qid":"O23","customer":"O","rep":2,"answer":"unknown"}
+{"qid":"O23","customer":"O","rep":3,"answer":"unknown"}
+{"qid":"O24","customer":"O","rep":1,"answer":"unknown"}
+{"qid":"O24","customer":"O","rep":2,"answer":"unknown"}
+{"qid":"O24","customer":"O","rep":3,"answer":"unknown"}

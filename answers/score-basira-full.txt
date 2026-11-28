@@ -1,0 +1,22 @@
+# basira (recall adaptive) + gpt-4.1-mini — majority of 3 answers per question
+
+| Measure | Score |
+|---|---:|
+| Someone else's fact mixed in | 60/60 |
+| Apply a stated condition | 60/60 |
+| Corrected facts | 60/60 |
+| Date said | 30/30 |
+| Which came first | 30/30 |
+| Days between | 24/30 |
+| Counting | 30/45 |
+| No answer exists | 45/45 |
+| **Overall** | **339/360** |
+
+Counting by question (two of the three counting questions are known to be ambiguous; report them separately):
+- clubs, courses, trips and groups: 0/15
+- trainers: 15/15
+- pets: 15/15
+
+6 answers were errors and count as wrong.
+
+answers file sha256 698b0ff20e70fe5de12baa6e31cbcada1d654cb06ee48d2a300964e652a0a703

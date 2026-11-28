@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="petalMain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b7b7b7"/>
+      <stop offset="100%" stop-color="#8a8a8a"/>
+    </linearGradient>
+    <linearGradient id="petalAlt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bdbdbd"/>
+      <stop offset="100%" stop-color="#9a9a9a"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#cecece"/>
+      <stop offset="60%" stop-color="#a8a8a8"/>
+      <stop offset="100%" stop-color="#7a7a7a"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer diamond frame (cadre doré bien visible) -->
+  <path d="M100 2 L198 100 L100 198 L2 100Z" fill="none" stroke="#b5b5b5" stroke-width="2.4" opacity="0.95"/>
+
+  <!-- Inner diamond frame -->
+  <path d="M100 28 L172 100 L100 172 L28 100Z" fill="none" stroke="#b5b5b5" stroke-width="1.4" opacity="0.65"/>
+
+  <!-- Fill between petals and diamond -->
+  <path d="M100 2 Q145 50 100 100 Q55 50 100 2Z" fill="#5e5e5e" opacity="0.5"/>
+  <path d="M198 100 Q150 145 100 100 Q150 55 198 100Z" fill="#5e5e5e" opacity="0.5"/>
+  <path d="M100 198 Q55 150 100 100 Q145 150 100 198Z" fill="#5e5e5e" opacity="0.5"/>
+  <path d="M2 100 Q50 55 100 100 Q50 145 2 100Z" fill="#5e5e5e" opacity="0.5"/>
+
+  <!-- 8 main petals - Cardinal (N, E, S, W) -->
+  <ellipse cx="100" cy="28" rx="20" ry="58" fill="url(#petalMain)" stroke="#b5b5b5" stroke-width="1.2" opacity="0.85"/>
+  <ellipse cx="100" cy="28" rx="20" ry="58" fill="url(#petalMain)" stroke="#b5b5b5" stroke-width="1.2" opacity="0.85" transform="rotate(90,100,100)"/>
+  <ellipse cx="100" cy="28" rx="20" ry="58" fill="url(#petalMain)" stroke="#b5b5b5" stroke-width="1.2" opacity="0.85" transform="rotate(180,100,100)"/>
+  <ellipse cx="100" cy="28" rx="20" ry="58" fill="url(#petalMain)" stroke="#b5b5b5" stroke-width="1.2" opacity="0.85" transform="rotate(270,100,100)"/>
+
+  <!-- 8 main petals - Diagonal (NE, SE, SW, NW) -->
+  <ellipse cx="100" cy="32" rx="17" ry="52" fill="url(#petalAlt)" stroke="#b5b5b5" stroke-width="1" opacity="0.75" transform="rotate(45,100,100)"/>
+  <ellipse cx="100" cy="32" rx="17" ry="52" fill="url(#petalAlt)" stroke="#b5b5b5" stroke-width="1" opacity="0.75" transform="rotate(135,100,100)"/>
+  <ellipse cx="100" cy="32" rx="17" ry="52" fill="url(#petalAlt)" stroke="#b5b5b5" stroke-width="1" opacity="0.75" transform="rotate(225,100,100)"/>
+  <ellipse cx="100" cy="32" rx="17" ry="52" fill="url(#petalAlt)" stroke="#b5b5b5" stroke-width="1" opacity="0.75" transform="rotate(315,100,100)"/>
+
+  <!-- Inner accent petals -->
+  <ellipse cx="100" cy="58" rx="9" ry="30" fill="#c6c6c6" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5" transform="rotate(22.5,100,100)"/>
+  <ellipse cx="100" cy="58" rx="9" ry="30" fill="#c6c6c6" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5" transform="rotate(67.5,100,100)"/>
+  <ellipse cx="100" cy="58" rx="9" ry="30" fill="#c6c6c6" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5" transform="rotate(112.5,100,100)"/>
+  <ellipse cx="100" cy="58" rx="9" ry="30" fill="#c6c6c6" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5" transform="rotate(157.5,100,100)"/>
+  <ellipse cx="100" cy="58" rx="9" ry="30" fill="#c6c6c6" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5" transform="rotate(202.5,100,100)"/>
+  <ellipse cx="100" cy="58" rx="9" ry="30" fill="#c6c6c6" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5" transform="rotate(247.5,100,100)"/>
+  <ellipse cx="100" cy="58" rx="9" ry="30" fill="#c6c6c6" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5" transform="rotate(292.5,100,100)"/>
+  <ellipse cx="100" cy="58" rx="9" ry="30" fill="#c6c6c6" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5" transform="rotate(337.5,100,100)"/>
+
+  <!-- Center jewel circles -->
+  <circle cx="100" cy="100" r="28" fill="url(#centerGlow)" stroke="#b5b5b5" stroke-width="1.5" opacity="0.8"/>
+  <circle cx="100" cy="100" r="17" fill="#7e7e7e" stroke="#b5b5b5" stroke-width="1" opacity="0.85"/>
+  <circle cx="100" cy="100" r="9" fill="#a8a8a8" stroke="#b5b5b5" stroke-width="0.7" opacity="0.8"/>
+  <circle cx="100" cy="100" r="4" fill="#d3d3d3" opacity="0.8"/>
+
+  <!-- Sparkles at petal tips -->
+  <circle cx="100" cy="5" r="3" fill="#d3d3d3" opacity="0.8"/>
+  <circle cx="168" cy="32" r="2.5" fill="#d3d3d3" opacity="0.7"/>
+  <circle cx="195" cy="100" r="3" fill="#d3d3d3" opacity="0.8"/>
+  <circle cx="168" cy="168" r="2.5" fill="#d3d3d3" opacity="0.7"/>
+  <circle cx="100" cy="195" r="3" fill="#d3d3d3" opacity="0.8"/>
+  <circle cx="32" cy="168" r="2.5" fill="#d3d3d3" opacity="0.7"/>
+  <circle cx="5" cy="100" r="3" fill="#d3d3d3" opacity="0.8"/>
+  <circle cx="32" cy="32" r="2.5" fill="#d3d3d3" opacity="0.7"/>
+
+  <!-- Edge connecting leaf shapes -->
+  <ellipse cx="50" cy="2" rx="10" ry="22" fill="#b1b1b1" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5"/>
+  <ellipse cx="150" cy="2" rx="10" ry="22" fill="#b1b1b1" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5"/>
+  <ellipse cx="2" cy="50" rx="22" ry="10" fill="#b1b1b1" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5"/>
+  <ellipse cx="2" cy="150" rx="22" ry="10" fill="#b1b1b1" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5"/>
+  <ellipse cx="198" cy="50" rx="22" ry="10" fill="#b1b1b1" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5"/>
+  <ellipse cx="198" cy="150" rx="22" ry="10" fill="#b1b1b1" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5"/>
+  <ellipse cx="50" cy="198" rx="10" ry="22" fill="#b1b1b1" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5"/>
+  <ellipse cx="150" cy="198" rx="10" ry="22" fill="#b1b1b1" stroke="#b5b5b5" stroke-width="0.6" opacity="0.5"/>
+</svg>

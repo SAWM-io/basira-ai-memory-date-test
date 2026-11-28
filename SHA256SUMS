@@ -1,0 +1,15 @@
+9612719364ecd7dc3d39280eca48cb638df819bf019b2fa7647a07dd5cf19395  ./LICENSE
+93210316104fc0681d7cc2ff4a21529aa7d345a6263ebcbc28145154e4a90bb2  ./README.md
+81b0b082d6f3e19f895dd5e9f5f10f654c0a63a5b000be712edb77084952c8a6  ./adapter/adapter-basira.mts
+07bf24e8ca5646d70d0bae9efff587ffc52f2d5a46d6a7d91ddeb3ebc737a6e1  ./adapter/adapter.mts.patch
+6f6f86c1b0e7f73a78b4d4c3db88189e6ed735c637e5e4cf64825b2feb0109a8  ./answers/answers-basira-2-customers-check.jsonl
+698b0ff20e70fe5de12baa6e31cbcada1d654cb06ee48d2a300964e652a0a703  ./answers/answers-basira-full.jsonl
+5a9967637a325f0c6667f07f9bd58592ef415c3b29d6c4afe23419c224528e98  ./answers/answers-echo-harness-check.jsonl
+0467a17c53d8fbbcab07ed7cbd9af5bb2ff92a09751c4ae5f22d52f2f08af0bb  ./answers/full-run.log
+d184afbd78577a47ea890556adc9d9d1a7a6aba739ff18b5e69901718ee9e28e  ./answers/score-basira-full.txt
+f68561e40f6a927da8cb3629561df568271c608ff58a5220cc0ad198fb747b14  ./answers/usage-full.jsonl
+577207bd61be7b568c15df23ff14ecba5b0c01b2353715de12af156940def24f  ./assets/date-test-by-type.png
+8f569de4dc93284966fb65fc6f3ff99e96dfc32e7ec621c0f6222dc247cc1ee3  ./assets/date-test-leaderboard.png
+6e457a39c3cf49891247cb9af8d45b3ae970dbf9c5863162a1ccf57f80f19c93  ./charts/charts.py
+9d058fd606f66b86bb69a36a6d6a8f8ae178374d27f8754eab76f1b04cb4e012  ./charts/sawm-flower.svg
+c4b0c2100e4e1e2e56c46eec1d2d2636773c49ede2b1d594f42d433684886450  ./results.json

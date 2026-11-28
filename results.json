@@ -1,0 +1,25 @@
+{
+  "test": "AI Memory Date Test (terracore-kr/ai-memory-date-test), commit 80c96fc6a57cfa62b3043c75ce04048e31087202",
+  "system": "SAWM & Basira Liquid Memory, production Basira API",
+  "recall": "POST /recall, depth adaptive (up to 320 memories), no limit set",
+  "answer_model": "gpt-4.1-mini, temperature 0, max_tokens 60",
+  "run": "single full run, 15 customers, 360 questions x 3 answers, majority vote",
+  "run_date": "2026-11-28",
+  "duration_minutes": 57,
+  "overall": {"correct": 339, "total": 360},
+  "by_type": {
+    "someone_elses_fact_mixed_in": [60, 60],
+    "apply_a_stated_condition": [60, 60],
+    "corrected_facts": [60, 60],
+    "date_said": [30, 30],
+    "which_came_first": [30, 30],
+    "days_between": [24, 30],
+    "counting": [30, 45],
+    "no_answer_exists": [45, 45]
+  },
+  "counting_by_question": {"trainers": [15, 15], "pets": [15, 15], "clubs_courses_trips_and_groups": [0, 15]},
+  "system_errors": {"answers": 6, "cause": "recall call failed after 6 attempts (HTTP code not recorded)", "questions_with_2_or_more_errors": 0, "effect_on_score": "none"},
+  "answer_model_usage": {"logged_calls": 1074, "input_tokens": 2166438, "output_tokens": 2759, "list_price_usd": 0.87},
+  "scorer": "quickstart/score.mts of the test, unchanged",
+  "answers_sha256": "698b0ff20e70fe5de12baa6e31cbcada1d654cb06ee48d2a300964e652a0a703"
+}

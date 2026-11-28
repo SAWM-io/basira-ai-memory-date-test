@@ -1,0 +1,18 @@
+basira (recall adaptive) + gpt-4.1-mini: 15 customers, 360 questions x 3 runs = 1080 answers
+  A Dana: done
+  B Luis: done
+  C Mina: done
+  D Priya: done
+  E Tomas: done
+  F Ines: done
+  G Rafael: done
+  H Keiko: done
+  I Oskar: done
+  J Leila: done
+  K Anders: done
+  L Sunita: done
+  M Bruno: done
+  N Yara: done
+  O Callum: done
+answers written to quickstart/answers-basira-full.jsonl
+score with: npx tsx quickstart/score.mts quickstart/answers-basira-full.jsonl

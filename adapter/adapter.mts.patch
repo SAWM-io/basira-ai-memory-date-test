@@ -1,0 +1,11 @@
+diff --git a/quickstart/adapter.mts b/quickstart/adapter.mts
+index 7b99e4b..6c18235 100644
+--- a/quickstart/adapter.mts
++++ b/quickstart/adapter.mts
+@@ -75,4 +75,5 @@ const fullTranscript: MemoryAdapter = {
+ //   async answer(id, question) { /* retrieve + answer; return text */ return "unknown" },
+ // }
+ 
+-export const adapters: Record<string, MemoryAdapter> = { echo, "full-transcript": fullTranscript /*, mine */ }
++import { basira } from "./adapter-basira.mts"
++export const adapters: Record<string, MemoryAdapter> = { echo, "full-transcript": fullTranscript, basira }
