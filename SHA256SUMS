@@ -1,5 +1,5 @@
 9612719364ecd7dc3d39280eca48cb638df819bf019b2fa7647a07dd5cf19395  ./LICENSE
-19fb297f574d589586938f21da8b8c004efe59bafdc8ac4e72b5d4e5b89a57b3  ./README.md
+aa7b1d8bf3ab1ac74055e58301ef3cdb56e6ece4dec6993287d129e749fc0d40  ./README.md
 81b0b082d6f3e19f895dd5e9f5f10f654c0a63a5b000be712edb77084952c8a6  ./adapter/adapter-basira.mts
 07bf24e8ca5646d70d0bae9efff587ffc52f2d5a46d6a7d91ddeb3ebc737a6e1  ./adapter/adapter.mts.patch
 6f6f86c1b0e7f73a78b4d4c3db88189e6ed735c637e5e4cf64825b2feb0109a8  ./answers/answers-basira-2-customers-check.jsonl
@@ -12,4 +12,8 @@ f68561e40f6a927da8cb3629561df568271c608ff58a5220cc0ad198fb747b14  ./answers/usag
 8f569de4dc93284966fb65fc6f3ff99e96dfc32e7ec621c0f6222dc247cc1ee3  ./assets/date-test-leaderboard.png
 6e457a39c3cf49891247cb9af8d45b3ae970dbf9c5863162a1ccf57f80f19c93  ./charts/charts.py
 9d058fd606f66b86bb69a36a6d6a8f8ae178374d27f8754eab76f1b04cb4e012  ./charts/sawm-flower.svg
-c4b0c2100e4e1e2e56c46eec1d2d2636773c49ede2b1d594f42d433684886450  ./results.json
+61e9d029935a05a522b4999e4fe6ee71d6132cc401b29b7e0ecd02d94bb72f18  ./results.json
+4557a3a695c2dcedee07558cdf86aed2dc3ca183d550408150086b62afc3e810  ./verification/extract-questions.mts
+66fd023727e63eeb8f9e3aaf29afcce98cc8ec87de11d9061e24911a08ac92fd  ./verification/questions-days-and-counting.jsonl
+2d45e51fbdbb0f2a127e7bc4f4fa3377a024c95037cd427557961cea28663411  ./verification/recall-check.json
+12069338c3d74674142e4ed94de1eed11e9ea2d901d1bc0f33990c427e84b198  ./verification/recall-check.py

@@ -21,5 +21,6 @@
   "system_errors": {"answers": 6, "cause": "recall call failed after 6 attempts (HTTP code not recorded)", "questions_with_2_or_more_errors": 0, "effect_on_score": "none"},
   "answer_model_usage": {"logged_calls": 1074, "input_tokens": 2166438, "output_tokens": 2759, "list_price_usd": 0.87},
   "scorer": "quickstart/score.mts of the test, unchanged",
-  "answers_sha256": "698b0ff20e70fe5de12baa6e31cbcada1d654cb06ee48d2a300964e652a0a703"
+  "answers_sha256": "698b0ff20e70fe5de12baa6e31cbcada1d654cb06ee48d2a300964e652a0a703",
+  "memory_vs_answer_model": {"points_lost_by_memory": 0, "points_lost_by_answer_model": 21, "check": "recall replayed read-only on all 75 days-between and counting questions: every needed fact returned with its correct date (75/75)", "file": "verification/recall-check.json"}
 }

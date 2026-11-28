@@ -1,0 +1,2612 @@
+[
+ {
+  "id": "A17",
+  "type": "days",
+  "expected": 162,
+  "model_answers": [
+   "163",
+   "163",
+   "163"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "marlowe",
+    "expected_date": "2026-02-03",
+    "returned_dates": [
+     "2026-02-03"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "pellam",
+    "expected_date": "2026-07-15",
+    "returned_dates": [
+     "2026-07-15"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "type": "days",
+  "expected": 97,
+  "model_answers": [
+   "97",
+   "97",
+   "ERROR Basira retries exhausted /recall"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "dunmere",
+    "expected_date": "2026-03-04",
+    "returned_dates": [
+     "2026-03-04"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "calloway",
+    "expected_date": "2026-06-09",
+    "returned_dates": [
+     "2026-06-09"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "6",
+   "6",
+   "6"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "marlowe",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-03"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "dunmere",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-04"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "calloway",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-09"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "pellam",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-15"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "A20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 77,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "corwin",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-04"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ysolde",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-15"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "quillon",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-12"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "fennimore",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-21"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "sorrel",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-21"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "B17",
+  "type": "days",
+  "expected": 175,
+  "model_answers": [
+   "176",
+   "176",
+   "176"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "orrin",
+    "expected_date": "2026-02-17",
+    "returned_dates": [
+     "2026-02-17"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "hesketh",
+    "expected_date": "2026-08-11",
+    "returned_dates": [
+     "2026-08-11"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "B18",
+  "type": "days",
+  "expected": 90,
+  "model_answers": [
+   "90",
+   "90",
+   "90"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "thackley",
+    "expected_date": "2026-03-25",
+    "returned_dates": [
+     "2026-03-25"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "lake",
+    "expected_date": "2026-06-23",
+    "returned_dates": [
+     "2026-06-23"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "B19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "6",
+   "6",
+   "6"
+  ],
+  "memories_returned": 81,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "orrin",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-17"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "thackley",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-25"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "lake",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-23"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "hesketh",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-08-11"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "B20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 77,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "aldous",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-25"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "renske",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-08-11"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "B21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "brannoch",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-20"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "pimlico",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "hazeldine",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-06"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "C17",
+  "type": "days",
+  "expected": 182,
+  "model_answers": [
+   "181",
+   "181",
+   "181"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "vasey",
+    "expected_date": "2026-02-26",
+    "returned_dates": [
+     "2026-02-26"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "stannard",
+    "expected_date": "2026-08-27",
+    "returned_dates": [
+     "2026-08-27"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "C18",
+  "type": "days",
+  "expected": 84,
+  "model_answers": [
+   "84",
+   "84",
+   "84"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "kirkby",
+    "expected_date": "2026-04-08",
+    "returned_dates": [
+     "2026-04-08"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "elder",
+    "expected_date": "2026-07-01",
+    "returned_dates": [
+     "2026-07-01"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "C19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "5",
+   "5",
+   "5"
+  ],
+  "memories_returned": 81,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "vasey",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-26"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "kirkby",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-08"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "elder",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-01"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "stannard",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-08-27"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "C20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 77,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "bertrand",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-08"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "liesel",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-08-27"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "C21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "thistlewick",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-02"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ludovic",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-19"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "primrose",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-19"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "D17",
+  "type": "days",
+  "expected": 129,
+  "model_answers": [
+   "129",
+   "129",
+   "129"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "alder",
+    "expected_date": "2026-01-25",
+    "returned_dates": [
+     "2026-01-25"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "nantwich",
+    "expected_date": "2026-06-03",
+    "returned_dates": [
+     "2026-06-03"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "D18",
+  "type": "days",
+  "expected": 70,
+  "model_answers": [
+   "70",
+   "70",
+   "71"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "moorcroft",
+    "expected_date": "2026-02-18",
+    "returned_dates": [
+     "2026-02-18"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "aysgarth",
+    "expected_date": "2026-04-29",
+    "returned_dates": [
+     "2026-04-29"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "D19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "6",
+   "6",
+   "5"
+  ],
+  "memories_returned": 84,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "alder",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-25"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "moorcroft",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-18"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "aysgarth",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-29"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "nantwich",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-03"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "D20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 78,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "alaric",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-18"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "magnus",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-03"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "D21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "brackwater",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-05"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "dimbleby",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-30"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "pargeter",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-30"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "E17",
+  "type": "days",
+  "expected": 145,
+  "model_answers": [
+   "146",
+   "146",
+   "146"
+  ],
+  "memories_returned": 81,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "brindle",
+    "expected_date": "2026-01-30",
+    "returned_dates": [
+     "2026-01-30"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "otterburn",
+    "expected_date": "2026-06-24",
+    "returned_dates": [
+     "2026-06-24"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "E18",
+  "type": "days",
+  "expected": 76,
+  "model_answers": [
+   "76",
+   "76",
+   "76"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "nunthorpe",
+    "expected_date": "2026-02-26",
+    "returned_dates": [
+     "2026-02-26"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "blencathra",
+    "expected_date": "2026-05-13",
+    "returned_dates": [
+     "2026-05-13"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "E19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "5",
+   "5",
+   "5"
+  ],
+  "memories_returned": 79,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "brindle",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-30"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "nunthorpe",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-26"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "blencathra",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-13"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "otterburn",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-24"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "E20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 76,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "benedikt",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-26"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "noemi",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-24"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "E21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "fenwold",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-09"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "elsworth",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-08"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "quenby",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-08"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "F17",
+  "type": "days",
+  "expected": 148,
+  "model_answers": [
+   "148",
+   "148",
+   "148"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "cresswell",
+    "expected_date": "2026-02-04",
+    "returned_dates": [
+     "2026-02-04"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "penrith",
+    "expected_date": "2026-07-02",
+    "returned_dates": [
+     "2026-07-02"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "F18",
+  "type": "days",
+  "expected": 82,
+  "model_answers": [
+   "82",
+   "82",
+   "82"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "overton",
+    "expected_date": "2026-03-06",
+    "returned_dates": [
+     "2026-03-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "coniston",
+    "expected_date": "2026-05-27",
+    "returned_dates": [
+     "2026-05-27"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "F19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "5",
+   "5",
+   "5"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "cresswell",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-04"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "overton",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "coniston",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-27"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "penrith",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-02"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "F20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 76,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "cosima",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "octavia",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-02"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "F21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 81,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "gristle",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-13"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "farnaby",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-17"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "rosamund",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-17"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "G17",
+  "type": "days",
+  "expected": 146,
+  "model_answers": [
+   "146",
+   "146",
+   "146"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "dovecote",
+    "expected_date": "2026-02-09",
+    "returned_dates": [
+     "2026-02-09"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "quantock",
+    "expected_date": "2026-07-05",
+    "returned_dates": [
+     "2026-07-05"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "G18",
+  "type": "days",
+  "expected": 77,
+  "model_answers": [
+   "77",
+   "77",
+   "77"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "polperro",
+    "expected_date": "2026-03-07",
+    "returned_dates": [
+     "2026-03-07"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "dentdale",
+    "expected_date": "2026-05-23",
+    "returned_dates": [
+     "2026-05-23"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "G19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "5",
+   "5",
+   "5"
+  ],
+  "memories_returned": 79,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "dovecote",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-09"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "polperro",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-07"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "dentdale",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-23"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "quantock",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-05"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "G20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 77,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "desmond",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-07"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "perrin",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-05"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "G21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "halloran",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-17"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "gilroy",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-19"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "sedgwick",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-19"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "H17",
+  "type": "days",
+  "expected": 149,
+  "model_answers": [
+   "150",
+   "150",
+   "150"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "eastwood",
+    "expected_date": "2026-02-14",
+    "returned_dates": [
+     "2026-02-14"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ribblehead",
+    "expected_date": "2026-07-13",
+    "returned_dates": [
+     "2026-07-13"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "H18",
+  "type": "days",
+  "expected": 83,
+  "model_answers": [
+   "83",
+   "83",
+   "83"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "quarndon",
+    "expected_date": "2026-03-15",
+    "returned_dates": [
+     "2026-03-15"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ennerdale",
+    "expected_date": "2026-06-06",
+    "returned_dates": [
+     "2026-06-06"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "H19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "6",
+   "6",
+   "6"
+  ],
+  "memories_returned": 81,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "eastwood",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-14"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "quarndon",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-15"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ennerdale",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ribblehead",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-13"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "H20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 77,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "elowen",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-15"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "quentin",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-13"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "H21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "ivorydale",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-21"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "hartigan",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-28"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "thurlow",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-28"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "I17",
+  "type": "days",
+  "expected": 147,
+  "model_answers": [
+   "147",
+   "147",
+   "147"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "fallowfield",
+    "expected_date": "2026-02-14",
+    "returned_dates": [
+     "2026-02-14"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "sheringham",
+    "expected_date": "2026-07-11",
+    "returned_dates": [
+     "2026-07-11"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "I18",
+  "type": "days",
+  "expected": 78,
+  "model_answers": [
+   "78",
+   "78",
+   "78"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "redbrook",
+    "expected_date": "2026-03-11",
+    "returned_dates": [
+     "2026-03-11"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "fleetwith",
+    "expected_date": "2026-05-28",
+    "returned_dates": [
+     "2026-05-28"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "I19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "6",
+   "6",
+   "6"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "fallowfield",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-14"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "redbrook",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-11"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "fleetwith",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-28"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "sheringham",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-11"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "I20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 78,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "florian",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-11"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "rosalind",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-11"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "I21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 81,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "juniperon",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-25"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ingleby",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-25"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "underhill",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-25"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "J17",
+  "type": "days",
+  "expected": 150,
+  "model_answers": [
+   "150",
+   "150",
+   "150"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "glenridding",
+    "expected_date": "2026-02-19",
+    "returned_dates": [
+     "2026-02-19"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "thirsk",
+    "expected_date": "2026-07-19",
+    "returned_dates": [
+     "2026-07-19"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "J18",
+  "type": "days",
+  "expected": 84,
+  "model_answers": [
+   "84",
+   "84",
+   "84"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "shalford",
+    "expected_date": "2026-03-19",
+    "returned_dates": [
+     "2026-03-19"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "grisedale",
+    "expected_date": "2026-06-11",
+    "returned_dates": [
+     "2026-06-11"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "J19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "5",
+   "5",
+   "5"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "glenridding",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-19"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "shalford",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-19"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "grisedale",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-11"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "thirsk",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-19"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "J20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 77,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "gideon",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-19"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "severin",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-19"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "J21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "kettlebeck",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-01-29"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "jessamy",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-04"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "verity",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-04"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "K17",
+  "type": "days",
+  "expected": 148,
+  "model_answers": [
+   "149",
+   "149",
+   "149"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "harrowgate",
+    "expected_date": "2026-02-24",
+    "returned_dates": [
+     "2026-02-24"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "uppingham",
+    "expected_date": "2026-07-22",
+    "returned_dates": [
+     "2026-07-22"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "K18",
+  "type": "days",
+  "expected": 79,
+  "model_answers": [
+   "79",
+   "79",
+   "79"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "tilbury",
+    "expected_date": "2026-03-20",
+    "returned_dates": [
+     "2026-03-20"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "helvellyn",
+    "expected_date": "2026-06-07",
+    "returned_dates": [
+     "2026-06-07"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "K19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "6",
+   "6",
+   "5"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "harrowgate",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-24"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "tilbury",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-20"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "helvellyn",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-07"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "uppingham",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-22"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "K20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 77,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "henrike",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-20"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "theodora",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-22"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "K21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "larkspurr",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-02"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "kilbride",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "wycliffe",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-06"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "L17",
+  "type": "days",
+  "expected": 151,
+  "model_answers": [
+   "151",
+   "151",
+   "151"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "inchbrook",
+    "expected_date": "2026-03-01",
+    "returned_dates": [
+     "2026-03-01"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ventnor",
+    "expected_date": "2026-07-30",
+    "returned_dates": [
+     "2026-07-30"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "L18",
+  "type": "days",
+  "expected": 85,
+  "model_answers": [
+   "85",
+   "85",
+   "85"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "upwell",
+    "expected_date": "2026-03-28",
+    "returned_dates": [
+     "2026-03-28"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ingleton",
+    "expected_date": "2026-06-21",
+    "returned_dates": [
+     "2026-06-21"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "L19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "5",
+   "5",
+   "5"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "inchbrook",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-01"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "upwell",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-28"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ingleton",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-21"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ventnor",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-30"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "L20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 77,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "isolde",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-28"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ulric",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-30"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "L21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "mossgrave",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "lockyer",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-15"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "yelland",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-15"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "M17",
+  "type": "days",
+  "expected": 147,
+  "model_answers": [
+   "147",
+   "147",
+   "147"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "jesmond",
+    "expected_date": "2026-03-06",
+    "returned_dates": [
+     "2026-03-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "whitstable",
+    "expected_date": "2026-07-31",
+    "returned_dates": [
+     "2026-07-31"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "M18",
+  "type": "days",
+  "expected": 71,
+  "model_answers": [
+   "71",
+   "71",
+   "71"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "vowchurch",
+    "expected_date": "2026-04-05",
+    "returned_dates": [
+     "2026-04-05"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "kentmere",
+    "expected_date": "2026-06-15",
+    "returned_dates": [
+     "2026-06-15"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "M19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "6",
+   "6",
+   "6"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "jesmond",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "vowchurch",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-05"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "kentmere",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-15"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "whitstable",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-31"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "M20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 78,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "jasper",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-05"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "valentina",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-31"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "M21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "nettlecombe",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-10"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "merriweather",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-15"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "zephyrine",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-15"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "N17",
+  "type": "days",
+  "expected": 143,
+  "model_answers": [
+   "143",
+   "143",
+   "143"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "kelsall",
+    "expected_date": "2026-03-06",
+    "returned_dates": [
+     "2026-03-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "yatton",
+    "expected_date": "2026-07-27",
+    "returned_dates": [
+     "2026-07-27"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "N18",
+  "type": "days",
+  "expected": 77,
+  "model_answers": [
+   "77",
+   "77",
+   "77"
+  ],
+  "memories_returned": 83,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "wickham",
+    "expected_date": "2026-04-01",
+    "returned_dates": [
+     "2026-04-01"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "loweswater",
+    "expected_date": "2026-06-17",
+    "returned_dates": [
+     "2026-06-17"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "N19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "5",
+   "5",
+   "5"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "kelsall",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-06"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "wickham",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-01"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "loweswater",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-17"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "yatton",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-27"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "N20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 77,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "katrin",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-01"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "wilhelmina",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-07-27"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "N21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 80,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "oakhurst",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-14"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "norbury",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-12"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "aldridge",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-12"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "O17",
+  "type": "days",
+  "expected": 148,
+  "model_answers": [
+   "148",
+   "148",
+   "147"
+  ],
+  "memories_returned": 84,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "lindley",
+    "expected_date": "2026-03-11",
+    "returned_dates": [
+     "2026-03-11"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "zennor",
+    "expected_date": "2026-08-06",
+    "returned_dates": [
+     "2026-08-06"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "O18",
+  "type": "days",
+  "expected": 72,
+  "model_answers": [
+   "72",
+   "72",
+   "72"
+  ],
+  "memories_returned": 84,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "yelverton",
+    "expected_date": "2026-04-09",
+    "returned_dates": [
+     "2026-04-09"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "mungrisdale",
+    "expected_date": "2026-06-20",
+    "returned_dates": [
+     "2026-06-20"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "O19",
+  "type": "count",
+  "expected": 4,
+  "model_answers": [
+   "5",
+   "5",
+   "5"
+  ],
+  "memories_returned": 82,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "lindley",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-03-11"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "yelverton",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-09"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "mungrisdale",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-06-20"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "zennor",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-08-06"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "O20",
+  "type": "count",
+  "expected": 2,
+  "model_answers": [
+   "2",
+   "2",
+   "2"
+  ],
+  "memories_returned": 77,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "leopold",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-04-09"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "xavier",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-08-06"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "O21",
+  "type": "count",
+  "expected": 3,
+  "model_answers": [
+   "3",
+   "3",
+   "3"
+  ],
+  "memories_returned": 79,
+  "all_needed_facts_returned": true,
+  "facts": [
+   {
+    "marker": "pendragon",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-02-18"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "ottoline",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-21"
+    ],
+    "ok": true
+   },
+   {
+    "marker": "blandford",
+    "expected_date": null,
+    "returned_dates": [
+     "2026-05-21"
+    ],
+    "ok": true
+   }
+  ]
+ }
+]
